@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": 7,
+  "sourceAudio": "audio/it/07_monte_serra.mp3",
+  "duration": 171.0,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "Il nostro percorso finisce qui. Per quest’ultima tappa non ho un monumento da indicarvi. Vi chiedo soltanto di alzare lo sguardo. Quello davanti a voi è il Monte Serra, la cima più alta dei Monti Pisani. Dalla Certosa l’ho sempre avuto davanti agli occhi. Oggi, dopo aver attraversato Calci, riesco a riconoscere un po’ meglio ciò che c’è fra queste strade e i suoi versanti: i torrenti che scendono verso la valle, gli oliveti, i borghi, i sentieri. La nostra passeggiata è rimasta nel centro del paese, ma Calci prosegue molto oltre. A Tre Colli si trova la chiesa di San Bartolomeo, oggi Santuario della Madonna delle Grazie, con la sua facciata romanica e le vetrate. A San Bernardo, la chiesa dei Santi Iacopo e Verano conserva la memoria di un antico luogo di vita eremitica. Sono luoghi da scoprire in un’altra uscita. Sul Serra ci sono anche molti sentieri e itinerari da esplorare. Prima, però, voglio tornare al motto del Comune di cui vi ho parlato davanti al Palazzo Comunale: Viret semperque virebit. “Verdeggia, e sempre verdeggerà.” La sera del 24 settembre 2018 un grande incendio attraversò i versanti del Monte Pisano. Il fuoco percorse più di mille ettari e cambiò il paesaggio sopra Calci. Quei numeri, però, dicono soltanto una parte di ciò che significò per chi abita qui. Il monte non è soltanto lo sfondo del paese: dalle sue pendici scende l’acqua di cui abbiamo parlato sul ponte; sui suoi versanti sono cresciuti boschi, oliveti e luoghi che fanno parte della vita della valle. Il paesaggio portò a lungo i segni del fuoco e, in parte, li porta ancora. Per questo il motto, qui, non mi sembra una frase da pronunciare alla leggera. Mi fa pensare alle persone che hanno continuato a prendersi cura del monte e al verde che, stagione dopo stagione, è tornato a crescere. Quando siamo partiti vi ho detto che dentro la Certosa avevo già visto tutto. Fuori, Calci la conoscevo soprattutto attraverso le storie che avevo studiato. Oggi ho visto quei luoghi uno dopo l’altro, camminando insieme a voi. Leggere la storia di un posto è una cosa; attraversarlo è tutt’altra esperienza. Io adesso, però, devo rientrare nella mia amata Certosa. Sono pur sempre un certosino, e per oggi mi sono allontanato abbastanza. Voi potete restare ancora un po’. Se avete tempo, fermatevi per un pasto, provate i prodotti locali, portate a casa l’olio di questa valle. Oppure scegliete uno dei percorsi che salgono verso il monte. Io, la prossima volta che uscirò, avrò già qualche idea su dove andare.",
+  "reviewNote": "Tappa 7 senza la traccia di chiusura, che è un file a parte (final_outro).",
+  "segments": [
+    {
+      "start": 0,
+      "end": 2.0,
+      "text": "Il nostro percorso finisce qui."
+    },
+    {
+      "start": 2.41,
+      "end": 5.51,
+      "text": "Per quest'ultima tappa non ho un monumento da indicarvi."
+    },
+    {
+      "start": 5.83,
+      "end": 8.45,
+      "text": "Vi chiedo soltanto di alzare lo sguardo."
+    },
+    {
+      "start": 8.99,
+      "end": 11.373,
+      "text": "Quello davanti a voi è il Monte Serra,"
+    },
+    {
+      "start": 11.53,
+      "end": 13.83,
+      "text": "la cima più alta dei Monti Pisani."
+    },
+    {
+      "start": 14.22,
+      "end": 17.09,
+      "text": "Dalla Certosa l'ho sempre avuto davanti agli occhi."
+    },
+    {
+      "start": 17.47,
+      "end": 19.803,
+      "text": "Oggi, dopo aver attraversato Calci,"
+    },
+    {
+      "start": 19.92,
+      "end": 21.83,
+      "text": "riesco a riconoscere un po' meglio"
+    },
+    {
+      "start": 21.83,
+      "end": 24.69,
+      "text": "ciò che c'è fra queste strade e i suoi versanti:"
+    },
+    {
+      "start": 25.07,
+      "end": 27.183,
+      "text": "i torrenti che scendono verso la valle,"
+    },
+    {
+      "start": 27.32,
+      "end": 29.97,
+      "text": "gli oliveti, i borghi, i sentieri."
+    },
+    {
+      "start": 30.52,
+      "end": 33.537,
+      "text": "La nostra passeggiata è rimasta nel centro del paese,"
+    },
+    {
+      "start": 33.72,
+      "end": 36.08,
+      "text": "ma Calci prosegue molto oltre."
+    },
+    {
+      "start": 36.49,
+      "end": 39.543,
+      "text": "A Tre Colli si trova la chiesa di San Bartolomeo,"
+    },
+    {
+      "start": 39.66,
+      "end": 42.183,
+      "text": "oggi Santuario della Madonna delle Grazie,"
+    },
+    {
+      "start": 42.32,
+      "end": 44.72,
+      "text": "con la sua facciata romanica e le vetrate."
+    },
+    {
+      "start": 45.11,
+      "end": 48.53,
+      "text": "A San Bernardo, la chiesa dei Santi Iacopo e Verano"
+    },
+    {
+      "start": 48.64,
+      "end": 52.01,
+      "text": "conserva la memoria di un antico luogo di vita eremitica."
+    },
+    {
+      "start": 52.36,
+      "end": 54.87,
+      "text": "Sono luoghi da scoprire in un'altra uscita."
+    },
+    {
+      "start": 55.27,
+      "end": 56.92,
+      "text": "Sul Serra ci sono anche molti"
+    },
+    {
+      "start": 56.92,
+      "end": 59.18,
+      "text": "sentieri e itinerari da esplorare."
+    },
+    {
+      "start": 59.54,
+      "end": 61.47,
+      "text": "Prima, però, voglio tornare al motto"
+    },
+    {
+      "start": 61.47,
+      "end": 63.49,
+      "text": "del Comune di cui vi ho parlato davanti"
+    },
+    {
+      "start": 63.49,
+      "end": 67.49,
+      "text": "al Palazzo Comunale: Viret semperque virebit."
+    },
+    {
+      "start": 67.84,
+      "end": 70.36,
+      "text": "“Verdeggia, e sempre verdeggerà.”"
+    },
+    {
+      "start": 70.76,
+      "end": 74.36,
+      "text": "La sera del 24 settembre 2018 un grande"
+    },
+    {
+      "start": 74.36,
+      "end": 77.47,
+      "text": "incendio attraversò i versanti del Monte Pisano."
+    },
+    {
+      "start": 77.9,
+      "end": 80.487,
+      "text": "Il fuoco percorse più di mille ettari"
+    },
+    {
+      "start": 80.63,
+      "end": 82.75,
+      "text": "e cambiò il paesaggio sopra Calci."
+    },
+    {
+      "start": 83.42,
+      "end": 85.91,
+      "text": "Quei numeri, però, dicono soltanto una parte"
+    },
+    {
+      "start": 85.91,
+      "end": 88.16,
+      "text": "di ciò che significò per chi abita qui."
+    },
+    {
+      "start": 88.75,
+      "end": 91.64,
+      "text": "Il monte non è soltanto lo sfondo del paese:"
+    },
+    {
+      "start": 92.01,
+      "end": 94.02,
+      "text": "dalle sue pendici scende l'acqua"
+    },
+    {
+      "start": 94.02,
+      "end": 95.8,
+      "text": "di cui abbiamo parlato sul ponte;"
+    },
+    {
+      "start": 96.34,
+      "end": 98.823,
+      "text": "sui suoi versanti sono cresciuti boschi,"
+    },
+    {
+      "start": 98.9,
+      "end": 102.47,
+      "text": "oliveti e luoghi che fanno parte della vita della valle."
+    },
+    {
+      "start": 103.05,
+      "end": 105.37,
+      "text": "Il paesaggio portò a lungo i segni"
+    },
+    {
+      "start": 105.37,
+      "end": 108.23,
+      "text": "del fuoco e, in parte, li porta ancora."
+    },
+    {
+      "start": 108.74,
+      "end": 111.39,
+      "text": "Per questo il motto, qui, non mi sembra"
+    },
+    {
+      "start": 111.39,
+      "end": 113.5,
+      "text": "una frase da pronunciare alla leggera."
+    },
+    {
+      "start": 114.01,
+      "end": 116.43,
+      "text": "Mi fa pensare alle persone che hanno continuato"
+    },
+    {
+      "start": 116.43,
+      "end": 119.58,
+      "text": "a prendersi cura del monte e al verde che,"
+    },
+    {
+      "start": 119.58,
+      "end": 122.51,
+      "text": "stagione dopo stagione, è tornato a crescere."
+    },
+    {
+      "start": 122.99,
+      "end": 124.667,
+      "text": "Quando siamo partiti vi ho detto"
+    },
+    {
+      "start": 124.69,
+      "end": 127.57,
+      "text": "che dentro la Certosa avevo già visto tutto."
+    },
+    {
+      "start": 128.08,
+      "end": 130.46,
+      "text": "Fuori, Calci la conoscevo soprattutto"
+    },
+    {
+      "start": 130.46,
+      "end": 132.72,
+      "text": "attraverso le storie che avevo studiato."
+    },
+    {
+      "start": 133.31,
+      "end": 136.137,
+      "text": "Oggi ho visto quei luoghi uno dopo l'altro,"
+    },
+    {
+      "start": 136.26,
+      "end": 137.72,
+      "text": "camminando insieme a voi."
+    },
+    {
+      "start": 138.24,
+      "end": 140.63,
+      "text": "Leggere la storia di un posto è una cosa;"
+    },
+    {
+      "start": 140.94,
+      "end": 143.8,
+      "text": "attraversarlo è tutt'altra esperienza."
+    },
+    {
+      "start": 144.39,
+      "end": 148.04,
+      "text": "Io adesso, però, devo rientrare nella mia amata Certosa."
+    },
+    {
+      "start": 148.38,
+      "end": 150.26,
+      "text": "Sono pur sempre un certosino,"
+    },
+    {
+      "start": 150.41,
+      "end": 152.92,
+      "text": "e per oggi mi sono allontanato abbastanza."
+    },
+    {
+      "start": 153.38,
+      "end": 155.22,
+      "text": "Voi potete restare ancora un po'."
+    },
+    {
+      "start": 155.59,
+      "end": 158.017,
+      "text": "Se avete tempo, fermatevi per un pasto,"
+    },
+    {
+      "start": 158.18,
+      "end": 159.66,
+      "text": "provate i prodotti locali,"
+    },
+    {
+      "start": 159.87,
+      "end": 162.28,
+      "text": "portate a casa l'olio di questa valle."
+    },
+    {
+      "start": 162.62,
+      "end": 164.65,
+      "text": "Oppure scegliete uno dei percorsi"
+    },
+    {
+      "start": 164.65,
+      "end": 166.08,
+      "text": "che salgono verso il monte."
+    },
+    {
+      "start": 166.47,
+      "end": 168.373,
+      "text": "Io, la prossima volta che uscirò,"
+    },
+    {
+      "start": 168.49,
+      "end": 170.71,
+      "text": "avrò già qualche idea su dove andare."
+    }
+  ],
+  "text": "Il nostro percorso finisce qui. Per quest'ultima tappa non ho un monumento da indicarvi. Vi chiedo soltanto di alzare lo sguardo. Quello davanti a voi è il Monte Serra, la cima più alta dei Monti Pisani. Dalla Certosa l'ho sempre avuto davanti agli occhi. Oggi, dopo aver attraversato Calci, riesco a riconoscere un po' meglio ciò che c'è fra queste strade e i suoi versanti: i torrenti che scendono verso la valle, gli oliveti, i borghi, i sentieri. La nostra passeggiata è rimasta nel centro del paese, ma Calci prosegue molto oltre. A Tre Colli si trova la chiesa di San Bartolomeo, oggi Santuario della Madonna delle Grazie, con la sua facciata romanica e le vetrate. A San Bernardo, la chiesa dei Santi Iacopo e Verano conserva la memoria di un antico luogo di vita eremitica. Sono luoghi da scoprire in un'altra uscita. Sul Serra ci sono anche molti sentieri e itinerari da esplorare. Prima, però, voglio tornare al motto del Comune di cui vi ho parlato davanti al Palazzo Comunale: Viret semperque virebit. “Verdeggia, e sempre verdeggerà.” La sera del 24 settembre 2018 un grande incendio attraversò i versanti del Monte Pisano. Il fuoco percorse più di mille ettari e cambiò il paesaggio sopra Calci. Quei numeri, però, dicono soltanto una parte di ciò che significò per chi abita qui. Il monte non è soltanto lo sfondo del paese: dalle sue pendici scende l'acqua di cui abbiamo parlato sul ponte; sui suoi versanti sono cresciuti boschi, oliveti e luoghi che fanno parte della vita della valle. Il paesaggio portò a lungo i segni del fuoco e, in parte, li porta ancora. Per questo il motto, qui, non mi sembra una frase da pronunciare alla leggera. Mi fa pensare alle persone che hanno continuato a prendersi cura del monte e al verde che, stagione dopo stagione, è tornato a crescere. Quando siamo partiti vi ho detto che dentro la Certosa avevo già visto tutto. Fuori, Calci la conoscevo soprattutto attraverso le storie che avevo studiato. Oggi ho visto quei luoghi uno dopo l'altro, camminando insieme a voi. Leggere la storia di un posto è una cosa; attraversarlo è tutt'altra esperienza. Io adesso, però, devo rientrare nella mia amata Certosa. Sono pur sempre un certosino, e per oggi mi sono allontanato abbastanza. Voi potete restare ancora un po'. Se avete tempo, fermatevi per un pasto, provate i prodotti locali, portate a casa l'olio di questa valle. Oppure scegliete uno dei percorsi che salgono verso il monte. Io, la prossima volta che uscirò, avrò già qualche idea su dove andare."
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": null,
+  "sourceAudio": "audio/it/transition_between_stops.mp3",
+  "duration": 7.84,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "Questa traccia fa parte dell’itinerario audio realizzato dal Comune di Calci. Quando siete pronti, raggiungete la prossima tappa.",
+  "reviewNote": "Testo del copione approvato con Bruno, dicembre 2026.",
+  "segments": [
+    {
+      "start": 0.03,
+      "end": 2.2,
+      "text": "Questa traccia fa parte dell'itinerario"
+    },
+    {
+      "start": 2.2,
+      "end": 4.52,
+      "text": "audio realizzato dal Comune di Calci."
+    },
+    {
+      "start": 4.86,
+      "end": 7.72,
+      "text": "Quando siete pronti, raggiungete la prossima tappa."
+    }
+  ],
+  "text": "Questa traccia fa parte dell'itinerario audio realizzato dal Comune di Calci. Quando siete pronti, raggiungete la prossima tappa."
+}

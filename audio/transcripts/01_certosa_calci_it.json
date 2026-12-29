@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": 1,
+  "sourceAudio": "audio/it/01_certosa_calci.mp3",
+  "duration": 165.0,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "Benvenuti alla Certosa di Calci. Io sono Bruno e, come forse avrete intuito dall’abito, sono un monaco certosino. Questa, da sempre, è casa mia. Prima di raccontarvi cosa c’è all’interno, date un’occhiata al complesso davanti a voi. La Certosa ha quasi due volti. La facciata più bassa era quella dei luoghi aperti anche a chi viveva nella valle: la farmacia, il parlatorio, la cappella. Oltre la corte si alza invece la facciata della chiesa, rivestita di marmo bianco. Da qui si capisce già che la Certosa non era separata completamente da Calci: c’erano spazi per il silenzio dei monaci e altri in cui il monastero incontrava il paese. La Certosa fu fondata nel Trecento. Da allora è cresciuta, si è trasformata, ha accolto generazioni di monaci. Dietro questa facciata ci sono chiostri, cappelle, celle, un refettorio. Luoghi costruiti per una vita scandita dalla preghiera, dal lavoro e dal silenzio. Sul silenzio, vi assicuro, siamo piuttosto preparati. Nel chiostro grande si affacciavano quindici celle. Una si può visitare: se entrate, potrete vedere da vicino com’era organizzata quella parte della vita certosina. Il refettorio racconta invece il momento della vita comune. Sono ambienti diversi, e visitarli aiuta a capire meglio una giornata qui dentro di quanto possa fare una semplice occhiata alla facciata. Oggi la Certosa ospita due musei, di cui vado molto fiero. Nel Museo Nazionale della Certosa Monumentale potete visitare gli ambienti della nostra vita di monaci e ammirare le opere che abbiamo custodito. C’è anche la Bibbia di Calci: quattro volumi miniati nel 1168. Pensate a quante mani sono servite per scrivere e decorare quelle pagine. Il Museo di Storia Naturale dell’Università di Pisa occupa invece parte degli antichi spazi di lavoro del monastero. Vi aspettano fossili, minerali, animali, la Galleria dei Cetacei e un grande acquario d’acqua dolce. Pensate: la galleria dove oggi sono esposti gli scheletri delle balene era un fienile aperto, usato per far essiccare il raccolto. È una trasformazione che mi sorprende ogni volta che la racconto. Se non ci siete ancora entrati, vi consiglio di tornarci: sarebbe un peccato lasciare Calci senza aver visto cosa c’è oltre queste mura. Io qui, però, ho già visto tutto. O almeno… tutto quello che si può vedere dentro queste mura. Calci la conosco attraverso i libri: ne ho studiato i luoghi, le storie, le persone. Ma non l’ho mai vista da vicino, camminandoci in mezzo. Oggi voglio fare un passo oltre queste mura. Ho deciso di uscire e, già che ci siete, potreste venire con me.",
+  "reviewNote": "Testo del copione approvato con Bruno, dicembre 2026.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 2.26,
+      "text": "Benvenuti alla Certosa di Calci."
+    },
+    {
+      "start": 2.59,
+      "end": 5.45,
+      "text": "Io sono Bruno e, come forse avrete intuito"
+    },
+    {
+      "start": 5.45,
+      "end": 7.85,
+      "text": "dall'abito, sono un monaco certosino."
+    },
+    {
+      "start": 8.26,
+      "end": 10.42,
+      "text": "Questa, da sempre, è casa mia."
+    },
+    {
+      "start": 10.82,
+      "end": 13.093,
+      "text": "Prima di raccontarvi cosa c'è all'interno,"
+    },
+    {
+      "start": 13.17,
+      "end": 15.42,
+      "text": "date un'occhiata al complesso davanti a voi."
+    },
+    {
+      "start": 15.75,
+      "end": 18.06,
+      "text": "La Certosa ha quasi due volti."
+    },
+    {
+      "start": 18.38,
+      "end": 20.68,
+      "text": "La facciata più bassa era quella dei luoghi"
+    },
+    {
+      "start": 20.68,
+      "end": 22.68,
+      "text": "aperti anche a chi viveva nella valle:"
+    },
+    {
+      "start": 22.89,
+      "end": 25.68,
+      "text": "la farmacia, il parlatorio, la cappella."
+    },
+    {
+      "start": 26.03,
+      "end": 28.45,
+      "text": "Oltre la corte si alza invece la facciata"
+    },
+    {
+      "start": 28.45,
+      "end": 31.04,
+      "text": "della chiesa, rivestita di marmo bianco."
+    },
+    {
+      "start": 31.41,
+      "end": 33.8,
+      "text": "Da qui si capisce già che la Certosa"
+    },
+    {
+      "start": 33.8,
+      "end": 36.11,
+      "text": "non era separata completamente da Calci:"
+    },
+    {
+      "start": 36.43,
+      "end": 38.743,
+      "text": "c'erano spazi per il silenzio dei monaci"
+    },
+    {
+      "start": 38.86,
+      "end": 41.72,
+      "text": "e altri in cui il monastero incontrava il paese."
+    },
+    {
+      "start": 42.06,
+      "end": 44.46,
+      "text": "La Certosa fu fondata nel Trecento."
+    },
+    {
+      "start": 44.7,
+      "end": 47.287,
+      "text": "Da allora è cresciuta, si è trasformata,"
+    },
+    {
+      "start": 47.45,
+      "end": 49.64,
+      "text": "ha accolto generazioni di monaci."
+    },
+    {
+      "start": 49.97,
+      "end": 52.493,
+      "text": "Dietro questa facciata ci sono chiostri,"
+    },
+    {
+      "start": 52.55,
+      "end": 54.75,
+      "text": "cappelle, celle, un refettorio."
+    },
+    {
+      "start": 55.03,
+      "end": 57.19,
+      "text": "Luoghi costruiti per una vita scandita"
+    },
+    {
+      "start": 57.19,
+      "end": 60.15,
+      "text": "dalla preghiera, dal lavoro e dal silenzio."
+    },
+    {
+      "start": 60.45,
+      "end": 64.08,
+      "text": "Sul silenzio, vi assicuro, siamo piuttosto preparati."
+    },
+    {
+      "start": 64.35,
+      "end": 67.41,
+      "text": "Nel chiostro grande si affacciavano quindici celle."
+    },
+    {
+      "start": 67.69,
+      "end": 70.16,
+      "text": "Una si può visitare: se entrate,"
+    },
+    {
+      "start": 70.23,
+      "end": 72.68,
+      "text": "potrete vedere da vicino com'era organizzata"
+    },
+    {
+      "start": 72.68,
+      "end": 74.56,
+      "text": "quella parte della vita certosina."
+    },
+    {
+      "start": 74.86,
+      "end": 76.69,
+      "text": "Il refettorio racconta invece"
+    },
+    {
+      "start": 76.69,
+      "end": 78.25,
+      "text": "il momento della vita comune."
+    },
+    {
+      "start": 78.55,
+      "end": 81.46,
+      "text": "Sono ambienti diversi, e visitarli aiuta"
+    },
+    {
+      "start": 81.46,
+      "end": 83.99,
+      "text": "a capire meglio una giornata qui dentro di quanto"
+    },
+    {
+      "start": 83.99,
+      "end": 86.46,
+      "text": "possa fare una semplice occhiata alla facciata."
+    },
+    {
+      "start": 86.79,
+      "end": 90.89,
+      "text": "Oggi la Certosa ospita due musei, di cui vado molto fiero."
+    },
+    {
+      "start": 91.19,
+      "end": 93.883,
+      "text": "Nel Museo Nazionale della Certosa Monumentale"
+    },
+    {
+      "start": 93.96,
+      "end": 96.2,
+      "text": "potete visitare gli ambienti della nostra vita"
+    },
+    {
+      "start": 96.2,
+      "end": 99.25,
+      "text": "di monaci e ammirare le opere che abbiamo custodito."
+    },
+    {
+      "start": 99.52,
+      "end": 101.09,
+      "text": "C'è anche la Bibbia di Calci:"
+    },
+    {
+      "start": 101.35,
+      "end": 104.54,
+      "text": "quattro volumi miniati nel 1168."
+    },
+    {
+      "start": 104.87,
+      "end": 106.96,
+      "text": "Pensate a quante mani sono servite"
+    },
+    {
+      "start": 106.96,
+      "end": 109.06,
+      "text": "per scrivere e decorare quelle pagine."
+    },
+    {
+      "start": 109.37,
+      "end": 112.86,
+      "text": "Il Museo di Storia Naturale dell'Università di Pisa occupa"
+    },
+    {
+      "start": 112.86,
+      "end": 115.93,
+      "text": "invece parte degli antichi spazi di lavoro del monastero."
+    },
+    {
+      "start": 116.2,
+      "end": 119.94,
+      "text": "Vi aspettano fossili, minerali, animali, la Galleria"
+    },
+    {
+      "start": 119.94,
+      "end": 122.85,
+      "text": "dei Cetacei e un grande acquario d'acqua dolce."
+    },
+    {
+      "start": 123.13,
+      "end": 125.78,
+      "text": "Pensate: la galleria dove oggi sono esposti"
+    },
+    {
+      "start": 125.78,
+      "end": 128.79,
+      "text": "gli scheletri delle balene era un fienile aperto,"
+    },
+    {
+      "start": 128.9,
+      "end": 130.99,
+      "text": "usato per far essiccare il raccolto."
+    },
+    {
+      "start": 131.26,
+      "end": 133.26,
+      "text": "È una trasformazione che mi sorprende"
+    },
+    {
+      "start": 133.26,
+      "end": 134.83,
+      "text": "ogni volta che la racconto."
+    },
+    {
+      "start": 135.13,
+      "end": 138.26,
+      "text": "Se non ci siete ancora entrati, vi consiglio di tornarci:"
+    },
+    {
+      "start": 138.47,
+      "end": 140.58,
+      "text": "sarebbe un peccato lasciare Calci senza"
+    },
+    {
+      "start": 140.58,
+      "end": 142.71,
+      "text": "aver visto cosa c'è oltre queste mura."
+    },
+    {
+      "start": 142.99,
+      "end": 145.25,
+      "text": "Io qui, però, ho già visto tutto."
+    },
+    {
+      "start": 145.51,
+      "end": 146.82,
+      "text": "O almeno… tutto quello"
+    },
+    {
+      "start": 146.82,
+      "end": 148.79,
+      "text": "che si può vedere dentro queste mura."
+    },
+    {
+      "start": 149.1,
+      "end": 151.21,
+      "text": "Calci la conosco attraverso i libri:"
+    },
+    {
+      "start": 151.42,
+      "end": 154.38,
+      "text": "ne ho studiato i luoghi, le storie, le persone."
+    },
+    {
+      "start": 154.63,
+      "end": 157.81,
+      "text": "Ma non l'ho mai vista da vicino, camminandoci in mezzo."
+    },
+    {
+      "start": 158.06,
+      "end": 160.82,
+      "text": "Oggi voglio fare un passo oltre queste mura."
+    },
+    {
+      "start": 161.04,
+      "end": 163.687,
+      "text": "Ho deciso di uscire e, già che ci siete,"
+    },
+    {
+      "start": 163.79,
+      "end": 164.913,
+      "text": "potreste venire con me."
+    }
+  ],
+  "text": "Benvenuti alla Certosa di Calci. Io sono Bruno e, come forse avrete intuito dall'abito, sono un monaco certosino. Questa, da sempre, è casa mia. Prima di raccontarvi cosa c'è all'interno, date un'occhiata al complesso davanti a voi. La Certosa ha quasi due volti. La facciata più bassa era quella dei luoghi aperti anche a chi viveva nella valle: la farmacia, il parlatorio, la cappella. Oltre la corte si alza invece la facciata della chiesa, rivestita di marmo bianco. Da qui si capisce già che la Certosa non era separata completamente da Calci: c'erano spazi per il silenzio dei monaci e altri in cui il monastero incontrava il paese. La Certosa fu fondata nel Trecento. Da allora è cresciuta, si è trasformata, ha accolto generazioni di monaci. Dietro questa facciata ci sono chiostri, cappelle, celle, un refettorio. Luoghi costruiti per una vita scandita dalla preghiera, dal lavoro e dal silenzio. Sul silenzio, vi assicuro, siamo piuttosto preparati. Nel chiostro grande si affacciavano quindici celle. Una si può visitare: se entrate, potrete vedere da vicino com'era organizzata quella parte della vita certosina. Il refettorio racconta invece il momento della vita comune. Sono ambienti diversi, e visitarli aiuta a capire meglio una giornata qui dentro di quanto possa fare una semplice occhiata alla facciata. Oggi la Certosa ospita due musei, di cui vado molto fiero. Nel Museo Nazionale della Certosa Monumentale potete visitare gli ambienti della nostra vita di monaci e ammirare le opere che abbiamo custodito. C'è anche la Bibbia di Calci: quattro volumi miniati nel 1168. Pensate a quante mani sono servite per scrivere e decorare quelle pagine. Il Museo di Storia Naturale dell'Università di Pisa occupa invece parte degli antichi spazi di lavoro del monastero. Vi aspettano fossili, minerali, animali, la Galleria dei Cetacei e un grande acquario d'acqua dolce. Pensate: la galleria dove oggi sono esposti gli scheletri delle balene era un fienile aperto, usato per far essiccare il raccolto. È una trasformazione che mi sorprende ogni volta che la racconto. Se non ci siete ancora entrati, vi consiglio di tornarci: sarebbe un peccato lasciare Calci senza aver visto cosa c'è oltre queste mura. Io qui, però, ho già visto tutto. O almeno… tutto quello che si può vedere dentro queste mura. Calci la conosco attraverso i libri: ne ho studiato i luoghi, le storie, le persone. Ma non l'ho mai vista da vicino, camminandoci in mezzo. Oggi voglio fare un passo oltre queste mura. Ho deciso di uscire e, già che ci siete, potreste venire con me."
+}

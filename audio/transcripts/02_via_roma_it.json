@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": 2,
+  "sourceAudio": "audio/it/02_via_roma.mp3",
+  "duration": 141.24,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "Questa è Via Roma, una delle strade più importanti del paese. Attraversa il centro di Calci e collega la Certosa alla Pieve, che incontreremo più avanti. Io, finora, l’avevo percorsa soltanto sulle mappe. Fermiamoci un momento. Voltatevi e guardate il profilo dei monti. Cercate quella cima che sporge dal crinale. La vedete? È la Verruca. Si chiama così proprio per la sua forma: quella sporgenza ricorda una verruca. Il nome non sarà poetico, ma è facile da ricordare. Forse a occhio nudo non si vede, ma sulla sommità si trova una fortezza. Da lassù si poteva controllare la pianura, la valle dell’Arno e le vie d’accesso a Pisa. Per la Repubblica pisana era un punto di osservazione e di difesa così importante da essere chiamato l’occhio dei Pisani. Questa rocca ha una storia molto più lunga della mia Certosa: compare già in un documento del 996. Nei secoli successivi fu contesa nelle guerre tra Pisa e Firenze. Se osservate di nuovo la cima, pensate alla differenza tra il nostro sguardo e quello di chi doveva difenderla. Per noi è un profilo nel paesaggio; da lassù la vista sulla pianura aveva un valore strategico. Sul versante che conduce verso la Verruca si trova anche il Convento di Sant’Agostino di Nicosia. Il nome viene da lontano: Ugo da Fagiano, già vescovo di Nicosia a Cipro, ne promosse la fondazione nel 1264. Una città del Mediterraneo ha lasciato così il proprio nome su un luogo di questa valle. E nei pressi del convento si trovano ancora tracce dei punti in cui si estraeva la pietra per le macine dei mulini e dei frantoi. Siamo partiti guardando una fortezza, e siamo già arrivati alle macine: Calci ha questo modo di collegare storie che sembrano lontane. Noi oggi non saliremo fin lassù. Se vi piace camminare, però, i sentieri sui versanti della Verruca meritano un’escursione a parte. A me piacerebbe farla un giorno e fermarmi in alto per una pausa di silenzio. Immagino che guardare la valle da lassù aiuti a trovare un po’ di pace. Per ora continuiamo lungo Via Roma. Fra poco ci fermeremo su un ponte: lì incontreremo qualcosa che ha avuto un ruolo altrettanto importante nella storia di Calci, ma che scorre molto più in basso.",
+  "reviewNote": "Testo del copione approvato con Bruno, dicembre 2026.",
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.443,
+      "text": "Questa è Via Roma,"
+    },
+    {
+      "start": 1.62,
+      "end": 4.11,
+      "text": "una delle strade più importanti del paese."
+    },
+    {
+      "start": 4.41,
+      "end": 7.467,
+      "text": "Attraversa il centro di Calci e collega la Certosa"
+    },
+    {
+      "start": 7.49,
+      "end": 9.92,
+      "text": "alla Pieve, che incontreremo più avanti."
+    },
+    {
+      "start": 10.29,
+      "end": 13.47,
+      "text": "Io, finora, l'avevo percorsa soltanto sulle mappe."
+    },
+    {
+      "start": 13.84,
+      "end": 15.17,
+      "text": "Fermiamoci un momento."
+    },
+    {
+      "start": 15.42,
+      "end": 18.1,
+      "text": "Voltatevi e guardate il profilo dei monti."
+    },
+    {
+      "start": 18.4,
+      "end": 20.85,
+      "text": "Cercate quella cima che sporge dal crinale."
+    },
+    {
+      "start": 21.19,
+      "end": 21.91,
+      "text": "La vedete?"
+    },
+    {
+      "start": 22.2,
+      "end": 23.2,
+      "text": "È la Verruca."
+    },
+    {
+      "start": 23.51,
+      "end": 25.77,
+      "text": "Si chiama così proprio per la sua forma:"
+    },
+    {
+      "start": 25.96,
+      "end": 28.16,
+      "text": "quella sporgenza ricorda una verruca."
+    },
+    {
+      "start": 28.37,
+      "end": 32.32,
+      "text": "Il nome non sarà poetico, ma è facile da ricordare."
+    },
+    {
+      "start": 32.69,
+      "end": 34.663,
+      "text": "Forse a occhio nudo non si vede,"
+    },
+    {
+      "start": 34.8,
+      "end": 37.27,
+      "text": "ma sulla sommità si trova una fortezza."
+    },
+    {
+      "start": 37.58,
+      "end": 40.037,
+      "text": "Da lassù si poteva controllare la pianura,"
+    },
+    {
+      "start": 40.1,
+      "end": 42.75,
+      "text": "la valle dell'Arno e le vie d'accesso a Pisa."
+    },
+    {
+      "start": 43.06,
+      "end": 45.1,
+      "text": "Per la Repubblica pisana era un punto"
+    },
+    {
+      "start": 45.1,
+      "end": 47.863,
+      "text": "di osservazione e di difesa così importante"
+    },
+    {
+      "start": 47.92,
+      "end": 50.47,
+      "text": "da essere chiamato l'occhio dei Pisani."
+    },
+    {
+      "start": 50.82,
+      "end": 53.21,
+      "text": "Questa rocca ha una storia molto più lunga"
+    },
+    {
+      "start": 53.21,
+      "end": 57.78,
+      "text": "della mia Certosa: compare già in un documento del 996."
+    },
+    {
+      "start": 58.15,
+      "end": 60.26,
+      "text": "Nei secoli successivi fu contesa"
+    },
+    {
+      "start": 60.26,
+      "end": 62.32,
+      "text": "nelle guerre tra Pisa e Firenze."
+    },
+    {
+      "start": 62.71,
+      "end": 64.487,
+      "text": "Se osservate di nuovo la cima,"
+    },
+    {
+      "start": 64.63,
+      "end": 67.11,
+      "text": "pensate alla differenza tra il nostro sguardo"
+    },
+    {
+      "start": 67.16,
+      "end": 68.94,
+      "text": "e quello di chi doveva difenderla."
+    },
+    {
+      "start": 69.33,
+      "end": 72.84,
+      "text": "Per noi è un profilo nel paesaggio; da lassù la vista"
+    },
+    {
+      "start": 72.84,
+      "end": 75.44,
+      "text": "sulla pianura aveva un valore strategico."
+    },
+    {
+      "start": 75.91,
+      "end": 78.93,
+      "text": "Sul versante che conduce verso la Verruca si trova"
+    },
+    {
+      "start": 78.93,
+      "end": 81.49,
+      "text": "anche il Convento di Sant'Agostino di Nicosia."
+    },
+    {
+      "start": 81.86,
+      "end": 84.703,
+      "text": "Il nome viene da lontano: Ugo da Fagiano,"
+    },
+    {
+      "start": 84.74,
+      "end": 86.777,
+      "text": "già vescovo di Nicosia a Cipro,"
+    },
+    {
+      "start": 86.9,
+      "end": 90.41,
+      "text": "ne promosse la fondazione nel 1264."
+    },
+    {
+      "start": 90.74,
+      "end": 93.36,
+      "text": "Una città del Mediterraneo ha lasciato così"
+    },
+    {
+      "start": 93.36,
+      "end": 95.61,
+      "text": "il proprio nome su un luogo di questa valle."
+    },
+    {
+      "start": 95.97,
+      "end": 98.75,
+      "text": "E nei pressi del convento si trovano ancora tracce"
+    },
+    {
+      "start": 98.75,
+      "end": 100.89,
+      "text": "dei punti in cui si estraeva la pietra"
+    },
+    {
+      "start": 100.89,
+      "end": 103.2,
+      "text": "per le macine dei mulini e dei frantoi."
+    },
+    {
+      "start": 103.6,
+      "end": 105.673,
+      "text": "Siamo partiti guardando una fortezza,"
+    },
+    {
+      "start": 105.81,
+      "end": 109.16,
+      "text": "e siamo già arrivati alle macine: Calci ha questo modo"
+    },
+    {
+      "start": 109.16,
+      "end": 111.47,
+      "text": "di collegare storie che sembrano lontane."
+    },
+    {
+      "start": 111.86,
+      "end": 113.87,
+      "text": "Noi oggi non saliremo fin lassù."
+    },
+    {
+      "start": 114.17,
+      "end": 117.09,
+      "text": "Se vi piace camminare, però, i sentieri sui versanti"
+    },
+    {
+      "start": 117.09,
+      "end": 119.84,
+      "text": "della Verruca meritano un'escursione a parte."
+    },
+    {
+      "start": 120.22,
+      "end": 122.51,
+      "text": "A me piacerebbe farla un giorno e fermarmi"
+    },
+    {
+      "start": 122.51,
+      "end": 124.55,
+      "text": "in alto per una pausa di silenzio."
+    },
+    {
+      "start": 124.9,
+      "end": 126.42,
+      "text": "Immagino che guardare la valle"
+    },
+    {
+      "start": 126.42,
+      "end": 128.71,
+      "text": "da lassù aiuti a trovare un po' di pace."
+    },
+    {
+      "start": 129.17,
+      "end": 131.3,
+      "text": "Per ora continuiamo lungo Via Roma."
+    },
+    {
+      "start": 131.62,
+      "end": 133.63,
+      "text": "Fra poco ci fermeremo su un ponte:"
+    },
+    {
+      "start": 133.85,
+      "end": 136.65,
+      "text": "lì incontreremo qualcosa che ha avuto un ruolo"
+    },
+    {
+      "start": 136.65,
+      "end": 139.077,
+      "text": "altrettanto importante nella storia di Calci,"
+    },
+    {
+      "start": 139.22,
+      "end": 141.1,
+      "text": "ma che scorre molto più in basso."
+    }
+  ],
+  "text": "Questa è Via Roma, una delle strade più importanti del paese. Attraversa il centro di Calci e collega la Certosa alla Pieve, che incontreremo più avanti. Io, finora, l'avevo percorsa soltanto sulle mappe. Fermiamoci un momento. Voltatevi e guardate il profilo dei monti. Cercate quella cima che sporge dal crinale. La vedete? È la Verruca. Si chiama così proprio per la sua forma: quella sporgenza ricorda una verruca. Il nome non sarà poetico, ma è facile da ricordare. Forse a occhio nudo non si vede, ma sulla sommità si trova una fortezza. Da lassù si poteva controllare la pianura, la valle dell'Arno e le vie d'accesso a Pisa. Per la Repubblica pisana era un punto di osservazione e di difesa così importante da essere chiamato l'occhio dei Pisani. Questa rocca ha una storia molto più lunga della mia Certosa: compare già in un documento del 996. Nei secoli successivi fu contesa nelle guerre tra Pisa e Firenze. Se osservate di nuovo la cima, pensate alla differenza tra il nostro sguardo e quello di chi doveva difenderla. Per noi è un profilo nel paesaggio; da lassù la vista sulla pianura aveva un valore strategico. Sul versante che conduce verso la Verruca si trova anche il Convento di Sant'Agostino di Nicosia. Il nome viene da lontano: Ugo da Fagiano, già vescovo di Nicosia a Cipro, ne promosse la fondazione nel 1264. Una città del Mediterraneo ha lasciato così il proprio nome su un luogo di questa valle. E nei pressi del convento si trovano ancora tracce dei punti in cui si estraeva la pietra per le macine dei mulini e dei frantoi. Siamo partiti guardando una fortezza, e siamo già arrivati alle macine: Calci ha questo modo di collegare storie che sembrano lontane. Noi oggi non saliremo fin lassù. Se vi piace camminare, però, i sentieri sui versanti della Verruca meritano un'escursione a parte. A me piacerebbe farla un giorno e fermarmi in alto per una pausa di silenzio. Immagino che guardare la valle da lassù aiuti a trovare un po' di pace. Per ora continuiamo lungo Via Roma. Fra poco ci fermeremo su un ponte: lì incontreremo qualcosa che ha avuto un ruolo altrettanto importante nella storia di Calci, ma che scorre molto più in basso."
+}

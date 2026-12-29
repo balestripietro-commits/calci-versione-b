@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": 3,
+  "sourceAudio": "audio/it/03_ponte_zambra.mp3",
+  "duration": 133.96,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "Fermiamoci sul ponte. Guardate l’acqua sotto di noi. Questa è una delle Zambre, i torrenti che attraversano il territorio di Calci. I due corsi principali sono la Zambra di Castelmaggiore e la Zambra di Montemagno. Più a valle le loro acque si uniscono e raggiungono l’Arno. Nei libri che ho letto su Calci, l’acqua tornava continuamente. E non perché si limitasse ad attraversare la valle: per secoli lavorava. E lavorava parecchio. I calcesani la raccoglievano e la guidavano in canali costruiti apposta. Uno di questi era chiamato Aldio: portava l’acqua alle ruote dei mulini e dei frantoi. L’acqua scendeva, la ruota girava, le macine trasformavano il grano in farina. Altrove si lavoravano le olive. Poi l’acqua riprendeva il suo corso e poteva mettere in moto un’altra ruota, più a valle. Provate un secondo a pensare a questa strada quando quei luoghi erano ancora al lavoro. Al rumore del torrente si aggiungevano quello delle ruote, delle macine, delle persone che entravano e uscivano dagli opifici. A metà Ottocento, in appena cinque chilometri, il sistema dell’Aldio alimentava 124 opifici idraulici. Capite perché Calci era conosciuta come il paese dei cento mulini? E oggi? Dove sono finiti tutti quei mulini? Perché, guardandoci intorno, non ne vediamo cento? Molti edifici sono cambiati; altri non esistono più. Qualcuno, però, conserva ancora le tracce di quel lavoro. Il Mulino Gangalandi, verso Castelmaggiore, è documentato almeno dal 1521 e rimase in attività fino al 1949. All’interno si conservano macine e ingranaggi. Non fa parte della nostra passeggiata, ma si può visitare su prenotazione. Tra una liturgia delle ore e l’altra, prima o poi, vorrei andarci anch’io. E se vi state chiedendo che fine abbia fatto, per i calcesani, quella storia di mugnai e macine… tenete la domanda. Più avanti vi porterò in una piazza dove non l’hanno dimenticata affatto. Vedrete. Adesso raggiungiamo la Pieve. Ne ho letto moltissimo e, lo ammetto, sono curioso di vederla da vicino.",
+  "reviewNote": "Testo del copione approvato con Bruno, dicembre 2026.",
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.41,
+      "text": "Fermiamoci sul ponte."
+    },
+    {
+      "start": 1.74,
+      "end": 3.35,
+      "text": "Guardate l'acqua sotto di noi."
+    },
+    {
+      "start": 3.68,
+      "end": 6.23,
+      "text": "Questa è una delle Zambre, i torrenti"
+    },
+    {
+      "start": 6.23,
+      "end": 8.35,
+      "text": "che attraversano il territorio di Calci."
+    },
+    {
+      "start": 8.71,
+      "end": 10.98,
+      "text": "I due corsi principali sono la Zambra"
+    },
+    {
+      "start": 10.98,
+      "end": 13.62,
+      "text": "di Castelmaggiore e la Zambra di Montemagno."
+    },
+    {
+      "start": 13.93,
+      "end": 15.5,
+      "text": "Più a valle le loro acque"
+    },
+    {
+      "start": 15.5,
+      "end": 17.43,
+      "text": "si uniscono e raggiungono l'Arno."
+    },
+    {
+      "start": 17.88,
+      "end": 19.673,
+      "text": "Nei libri che ho letto su Calci,"
+    },
+    {
+      "start": 19.75,
+      "end": 21.95,
+      "text": "l'acqua tornava continuamente."
+    },
+    {
+      "start": 22.25,
+      "end": 24.46,
+      "text": "E non perché si limitasse ad attraversare"
+    },
+    {
+      "start": 24.46,
+      "end": 26.95,
+      "text": "la valle: per secoli lavorava."
+    },
+    {
+      "start": 27.16,
+      "end": 28.63,
+      "text": "E lavorava parecchio."
+    },
+    {
+      "start": 28.96,
+      "end": 30.73,
+      "text": "I calcesani la raccoglievano"
+    },
+    {
+      "start": 30.76,
+      "end": 33.24,
+      "text": "e la guidavano in canali costruiti apposta."
+    },
+    {
+      "start": 33.55,
+      "end": 35.74,
+      "text": "Uno di questi era chiamato Aldio:"
+    },
+    {
+      "start": 36.0,
+      "end": 39.0,
+      "text": "portava l'acqua alle ruote dei mulini e dei frantoi."
+    },
+    {
+      "start": 39.39,
+      "end": 41.697,
+      "text": "L'acqua scendeva, la ruota girava,"
+    },
+    {
+      "start": 41.84,
+      "end": 44.38,
+      "text": "le macine trasformavano il grano in farina."
+    },
+    {
+      "start": 44.73,
+      "end": 46.68,
+      "text": "Altrove si lavoravano le olive."
+    },
+    {
+      "start": 47.06,
+      "end": 49.58,
+      "text": "Poi l'acqua riprendeva il suo corso e poteva"
+    },
+    {
+      "start": 49.58,
+      "end": 52.19,
+      "text": "mettere in moto un'altra ruota, più a valle."
+    },
+    {
+      "start": 52.58,
+      "end": 54.977,
+      "text": "Provate un secondo a pensare a questa strada"
+    },
+    {
+      "start": 55.02,
+      "end": 57.2,
+      "text": "quando quei luoghi erano ancora al lavoro."
+    },
+    {
+      "start": 57.59,
+      "end": 59.77,
+      "text": "Al rumore del torrente si aggiungevano"
+    },
+    {
+      "start": 59.77,
+      "end": 61.757,
+      "text": "quello delle ruote, delle macine,"
+    },
+    {
+      "start": 61.84,
+      "end": 64.91,
+      "text": "delle persone che entravano e uscivano dagli opifici."
+    },
+    {
+      "start": 65.28,
+      "end": 68.237,
+      "text": "A metà Ottocento, in appena cinque chilometri,"
+    },
+    {
+      "start": 68.34,
+      "end": 72.65,
+      "text": "il sistema dell'Aldio alimentava 124 opifici idraulici."
+    },
+    {
+      "start": 72.96,
+      "end": 74.96,
+      "text": "Capite perché Calci era conosciuta"
+    },
+    {
+      "start": 74.96,
+      "end": 76.95,
+      "text": "come il paese dei cento mulini?"
+    },
+    {
+      "start": 77.41,
+      "end": 78.02,
+      "text": "E oggi?"
+    },
+    {
+      "start": 78.25,
+      "end": 80.28,
+      "text": "Dove sono finiti tutti quei mulini?"
+    },
+    {
+      "start": 80.56,
+      "end": 83.62,
+      "text": "Perché, guardandoci intorno, non ne vediamo cento?"
+    },
+    {
+      "start": 83.88,
+      "end": 87.37,
+      "text": "Molti edifici sono cambiati; altri non esistono più."
+    },
+    {
+      "start": 87.72,
+      "end": 91.03,
+      "text": "Qualcuno, però, conserva ancora le tracce di quel lavoro."
+    },
+    {
+      "start": 91.37,
+      "end": 94.157,
+      "text": "Il Mulino Gangalandi, verso Castelmaggiore,"
+    },
+    {
+      "start": 94.3,
+      "end": 97.29,
+      "text": "è documentato almeno dal 1521"
+    },
+    {
+      "start": 97.46,
+      "end": 100.79,
+      "text": "e rimase in attività fino al 1949."
+    },
+    {
+      "start": 101.11,
+      "end": 104.18,
+      "text": "All'interno si conservano macine e ingranaggi."
+    },
+    {
+      "start": 104.39,
+      "end": 106.477,
+      "text": "Non fa parte della nostra passeggiata,"
+    },
+    {
+      "start": 106.6,
+      "end": 108.68,
+      "text": "ma si può visitare su prenotazione."
+    },
+    {
+      "start": 109.04,
+      "end": 111.147,
+      "text": "Tra una liturgia delle ore e l'altra,"
+    },
+    {
+      "start": 111.25,
+      "end": 113.49,
+      "text": "prima o poi, vorrei andarci anch'io."
+    },
+    {
+      "start": 113.86,
+      "end": 116.447,
+      "text": "E se vi state chiedendo che fine abbia fatto,"
+    },
+    {
+      "start": 116.51,
+      "end": 118.14,
+      "text": "per i calcesani, quella storia"
+    },
+    {
+      "start": 118.14,
+      "end": 121.5,
+      "text": "di mugnai e macine… tenete la domanda."
+    },
+    {
+      "start": 121.73,
+      "end": 123.81,
+      "text": "Più avanti vi porterò in una piazza"
+    },
+    {
+      "start": 123.81,
+      "end": 125.94,
+      "text": "dove non l'hanno dimenticata affatto."
+    },
+    {
+      "start": 126.18,
+      "end": 126.82,
+      "text": "Vedrete."
+    },
+    {
+      "start": 127.2,
+      "end": 128.967,
+      "text": "Adesso raggiungiamo la Pieve."
+    },
+    {
+      "start": 129.13,
+      "end": 131.757,
+      "text": "Ne ho letto moltissimo e, lo ammetto,"
+    },
+    {
+      "start": 131.86,
+      "end": 133.827,
+      "text": "sono curioso di vederla da vicino."
+    }
+  ],
+  "text": "Fermiamoci sul ponte. Guardate l'acqua sotto di noi. Questa è una delle Zambre, i torrenti che attraversano il territorio di Calci. I due corsi principali sono la Zambra di Castelmaggiore e la Zambra di Montemagno. Più a valle le loro acque si uniscono e raggiungono l'Arno. Nei libri che ho letto su Calci, l'acqua tornava continuamente. E non perché si limitasse ad attraversare la valle: per secoli lavorava. E lavorava parecchio. I calcesani la raccoglievano e la guidavano in canali costruiti apposta. Uno di questi era chiamato Aldio: portava l'acqua alle ruote dei mulini e dei frantoi. L'acqua scendeva, la ruota girava, le macine trasformavano il grano in farina. Altrove si lavoravano le olive. Poi l'acqua riprendeva il suo corso e poteva mettere in moto un'altra ruota, più a valle. Provate un secondo a pensare a questa strada quando quei luoghi erano ancora al lavoro. Al rumore del torrente si aggiungevano quello delle ruote, delle macine, delle persone che entravano e uscivano dagli opifici. A metà Ottocento, in appena cinque chilometri, il sistema dell'Aldio alimentava 124 opifici idraulici. Capite perché Calci era conosciuta come il paese dei cento mulini? E oggi? Dove sono finiti tutti quei mulini? Perché, guardandoci intorno, non ne vediamo cento? Molti edifici sono cambiati; altri non esistono più. Qualcuno, però, conserva ancora le tracce di quel lavoro. Il Mulino Gangalandi, verso Castelmaggiore, è documentato almeno dal 1521 e rimase in attività fino al 1949. All'interno si conservano macine e ingranaggi. Non fa parte della nostra passeggiata, ma si può visitare su prenotazione. Tra una liturgia delle ore e l'altra, prima o poi, vorrei andarci anch'io. E se vi state chiedendo che fine abbia fatto, per i calcesani, quella storia di mugnai e macine… tenete la domanda. Più avanti vi porterò in una piazza dove non l'hanno dimenticata affatto. Vedrete. Adesso raggiungiamo la Pieve. Ne ho letto moltissimo e, lo ammetto, sono curioso di vederla da vicino."
+}

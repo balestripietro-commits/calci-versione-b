@@ -1,0 +1,4505 @@
+{
+  "metadata": {
+    "soundFile": "audio/it/06_piazza_garibaldi.mp3",
+    "duration": 138.44,
+    "generator": "Montreal Forced Aligner italian_cv 2.0 sul copione approvato · forme A-H e X di Rhubarb",
+    "reviewRequired": false
+  },
+  "mouthCues": [
+    {
+      "start": 0,
+      "end": 0.06,
+      "value": "B"
+    },
+    {
+      "start": 0.06,
+      "end": 0.12,
+      "value": "A"
+    },
+    {
+      "start": 0.12,
+      "end": 0.19,
+      "value": "F"
+    },
+    {
+      "start": 0.19,
+      "end": 0.53,
+      "value": "B"
+    },
+    {
+      "start": 0.53,
+      "end": 0.59,
+      "value": "F"
+    },
+    {
+      "start": 0.59,
+      "end": 0.71,
+      "value": "B"
+    },
+    {
+      "start": 0.71,
+      "end": 0.81,
+      "value": "C"
+    },
+    {
+      "start": 0.81,
+      "end": 0.93,
+      "value": "A"
+    },
+    {
+      "start": 0.93,
+      "end": 1.1,
+      "value": "E"
+    },
+    {
+      "start": 1.1,
+      "end": 1.28,
+      "value": "F"
+    },
+    {
+      "start": 1.28,
+      "end": 1.36,
+      "value": "C"
+    },
+    {
+      "start": 1.36,
+      "end": 1.81,
+      "value": "B"
+    },
+    {
+      "start": 1.81,
+      "end": 1.87,
+      "value": "G"
+    },
+    {
+      "start": 1.87,
+      "end": 1.96,
+      "value": "C"
+    },
+    {
+      "start": 1.96,
+      "end": 2.15,
+      "value": "E"
+    },
+    {
+      "start": 2.15,
+      "end": 2.22,
+      "value": "A"
+    },
+    {
+      "start": 2.22,
+      "end": 2.44,
+      "value": "F"
+    },
+    {
+      "start": 2.44,
+      "end": 2.78,
+      "value": "X"
+    },
+    {
+      "start": 2.78,
+      "end": 2.88,
+      "value": "A"
+    },
+    {
+      "start": 2.88,
+      "end": 2.95,
+      "value": "C"
+    },
+    {
+      "start": 2.95,
+      "end": 3.06,
+      "value": "B"
+    },
+    {
+      "start": 3.06,
+      "end": 3.12,
+      "value": "A"
+    },
+    {
+      "start": 3.12,
+      "end": 3.36,
+      "value": "C"
+    },
+    {
+      "start": 3.36,
+      "end": 3.44,
+      "value": "B"
+    },
+    {
+      "start": 3.44,
+      "end": 3.66,
+      "value": "C"
+    },
+    {
+      "start": 3.66,
+      "end": 3.75,
+      "value": "B"
+    },
+    {
+      "start": 3.75,
+      "end": 3.86,
+      "value": "E"
+    },
+    {
+      "start": 3.86,
+      "end": 3.98,
+      "value": "C"
+    },
+    {
+      "start": 3.98,
+      "end": 4.1,
+      "value": "B"
+    },
+    {
+      "start": 4.1,
+      "end": 4.17,
+      "value": "A"
+    },
+    {
+      "start": 4.17,
+      "end": 4.46,
+      "value": "B"
+    },
+    {
+      "start": 4.46,
+      "end": 4.64,
+      "value": "D"
+    },
+    {
+      "start": 4.64,
+      "end": 4.76,
+      "value": "E"
+    },
+    {
+      "start": 4.76,
+      "end": 4.84,
+      "value": "C"
+    },
+    {
+      "start": 4.84,
+      "end": 4.9,
+      "value": "A"
+    },
+    {
+      "start": 4.9,
+      "end": 5.03,
+      "value": "E"
+    },
+    {
+      "start": 5.03,
+      "end": 5.09,
+      "value": "A"
+    },
+    {
+      "start": 5.09,
+      "end": 5.18,
+      "value": "B"
+    },
+    {
+      "start": 5.18,
+      "end": 5.24,
+      "value": "C"
+    },
+    {
+      "start": 5.24,
+      "end": 5.35,
+      "value": "E"
+    },
+    {
+      "start": 5.35,
+      "end": 5.9,
+      "value": "B"
+    },
+    {
+      "start": 5.9,
+      "end": 6.29,
+      "value": "X"
+    },
+    {
+      "start": 6.29,
+      "end": 6.47,
+      "value": "F"
+    },
+    {
+      "start": 6.47,
+      "end": 6.54,
+      "value": "H"
+    },
+    {
+      "start": 6.54,
+      "end": 6.6,
+      "value": "A"
+    },
+    {
+      "start": 6.6,
+      "end": 6.72,
+      "value": "E"
+    },
+    {
+      "start": 6.72,
+      "end": 6.87,
+      "value": "B"
+    },
+    {
+      "start": 6.87,
+      "end": 7.06,
+      "value": "C"
+    },
+    {
+      "start": 7.06,
+      "end": 7.12,
+      "value": "G"
+    },
+    {
+      "start": 7.12,
+      "end": 7.23,
+      "value": "E"
+    },
+    {
+      "start": 7.23,
+      "end": 7.31,
+      "value": "B"
+    },
+    {
+      "start": 7.31,
+      "end": 7.38,
+      "value": "C"
+    },
+    {
+      "start": 7.38,
+      "end": 7.64,
+      "value": "B"
+    },
+    {
+      "start": 7.64,
+      "end": 7.8,
+      "value": "D"
+    },
+    {
+      "start": 7.8,
+      "end": 7.92,
+      "value": "E"
+    },
+    {
+      "start": 7.92,
+      "end": 7.99,
+      "value": "C"
+    },
+    {
+      "start": 7.99,
+      "end": 8.12,
+      "value": "H"
+    },
+    {
+      "start": 8.12,
+      "end": 8.25,
+      "value": "D"
+    },
+    {
+      "start": 8.25,
+      "end": 8.38,
+      "value": "F"
+    },
+    {
+      "start": 8.38,
+      "end": 8.45,
+      "value": "C"
+    },
+    {
+      "start": 8.45,
+      "end": 8.54,
+      "value": "A"
+    },
+    {
+      "start": 8.54,
+      "end": 8.7,
+      "value": "B"
+    },
+    {
+      "start": 8.7,
+      "end": 8.94,
+      "value": "C"
+    },
+    {
+      "start": 8.94,
+      "end": 9.03,
+      "value": "H"
+    },
+    {
+      "start": 9.03,
+      "end": 9.1,
+      "value": "C"
+    },
+    {
+      "start": 9.1,
+      "end": 9.23,
+      "value": "F"
+    },
+    {
+      "start": 9.23,
+      "end": 9.38,
+      "value": "E"
+    },
+    {
+      "start": 9.38,
+      "end": 9.46,
+      "value": "B"
+    },
+    {
+      "start": 9.46,
+      "end": 9.66,
+      "value": "C"
+    },
+    {
+      "start": 9.66,
+      "end": 9.74,
+      "value": "X"
+    },
+    {
+      "start": 9.74,
+      "end": 9.91,
+      "value": "C"
+    },
+    {
+      "start": 9.91,
+      "end": 9.99,
+      "value": "H"
+    },
+    {
+      "start": 9.99,
+      "end": 10.05,
+      "value": "C"
+    },
+    {
+      "start": 10.05,
+      "end": 10.11,
+      "value": "A"
+    },
+    {
+      "start": 10.11,
+      "end": 10.26,
+      "value": "D"
+    },
+    {
+      "start": 10.26,
+      "end": 10.47,
+      "value": "B"
+    },
+    {
+      "start": 10.47,
+      "end": 10.96,
+      "value": "C"
+    },
+    {
+      "start": 10.96,
+      "end": 11.04,
+      "value": "A"
+    },
+    {
+      "start": 11.04,
+      "end": 11.19,
+      "value": "B"
+    },
+    {
+      "start": 11.19,
+      "end": 11.28,
+      "value": "E"
+    },
+    {
+      "start": 11.28,
+      "end": 11.49,
+      "value": "C"
+    },
+    {
+      "start": 11.49,
+      "end": 11.73,
+      "value": "B"
+    },
+    {
+      "start": 11.73,
+      "end": 11.79,
+      "value": "G"
+    },
+    {
+      "start": 11.79,
+      "end": 11.88,
+      "value": "E"
+    },
+    {
+      "start": 11.88,
+      "end": 12.01,
+      "value": "D"
+    },
+    {
+      "start": 12.01,
+      "end": 12.07,
+      "value": "G"
+    },
+    {
+      "start": 12.07,
+      "end": 12.15,
+      "value": "C"
+    },
+    {
+      "start": 12.15,
+      "end": 12.36,
+      "value": "E"
+    },
+    {
+      "start": 12.36,
+      "end": 12.73,
+      "value": "X"
+    },
+    {
+      "start": 12.73,
+      "end": 12.87,
+      "value": "F"
+    },
+    {
+      "start": 12.87,
+      "end": 13.08,
+      "value": "B"
+    },
+    {
+      "start": 13.08,
+      "end": 13.18,
+      "value": "X"
+    },
+    {
+      "start": 13.18,
+      "end": 13.4,
+      "value": "F"
+    },
+    {
+      "start": 13.4,
+      "end": 13.5,
+      "value": "C"
+    },
+    {
+      "start": 13.5,
+      "end": 13.8,
+      "value": "B"
+    },
+    {
+      "start": 13.8,
+      "end": 14.1,
+      "value": "E"
+    },
+    {
+      "start": 14.1,
+      "end": 14.2,
+      "value": "C"
+    },
+    {
+      "start": 14.2,
+      "end": 14.3,
+      "value": "A"
+    },
+    {
+      "start": 14.3,
+      "end": 14.6,
+      "value": "B"
+    },
+    {
+      "start": 14.6,
+      "end": 14.77,
+      "value": "E"
+    },
+    {
+      "start": 14.77,
+      "end": 14.9,
+      "value": "X"
+    },
+    {
+      "start": 14.9,
+      "end": 15.04,
+      "value": "H"
+    },
+    {
+      "start": 15.04,
+      "end": 15.1,
+      "value": "C"
+    },
+    {
+      "start": 15.1,
+      "end": 15.16,
+      "value": "A"
+    },
+    {
+      "start": 15.16,
+      "end": 15.3,
+      "value": "D"
+    },
+    {
+      "start": 15.3,
+      "end": 15.5,
+      "value": "B"
+    },
+    {
+      "start": 15.5,
+      "end": 15.57,
+      "value": "C"
+    },
+    {
+      "start": 15.57,
+      "end": 15.75,
+      "value": "B"
+    },
+    {
+      "start": 15.75,
+      "end": 15.84,
+      "value": "E"
+    },
+    {
+      "start": 15.84,
+      "end": 15.98,
+      "value": "B"
+    },
+    {
+      "start": 15.98,
+      "end": 16.06,
+      "value": "C"
+    },
+    {
+      "start": 16.06,
+      "end": 16.21,
+      "value": "E"
+    },
+    {
+      "start": 16.21,
+      "end": 16.39,
+      "value": "B"
+    },
+    {
+      "start": 16.39,
+      "end": 16.49,
+      "value": "C"
+    },
+    {
+      "start": 16.49,
+      "end": 16.66,
+      "value": "B"
+    },
+    {
+      "start": 16.66,
+      "end": 16.75,
+      "value": "E"
+    },
+    {
+      "start": 16.75,
+      "end": 16.93,
+      "value": "C"
+    },
+    {
+      "start": 16.93,
+      "end": 16.99,
+      "value": "G"
+    },
+    {
+      "start": 16.99,
+      "end": 17.35,
+      "value": "B"
+    },
+    {
+      "start": 17.35,
+      "end": 17.47,
+      "value": "D"
+    },
+    {
+      "start": 17.47,
+      "end": 17.55,
+      "value": "H"
+    },
+    {
+      "start": 17.55,
+      "end": 17.82,
+      "value": "B"
+    },
+    {
+      "start": 17.82,
+      "end": 18.25,
+      "value": "X"
+    },
+    {
+      "start": 18.25,
+      "end": 18.39,
+      "value": "C"
+    },
+    {
+      "start": 18.39,
+      "end": 18.47,
+      "value": "B"
+    },
+    {
+      "start": 18.47,
+      "end": 18.53,
+      "value": "G"
+    },
+    {
+      "start": 18.53,
+      "end": 18.71,
+      "value": "B"
+    },
+    {
+      "start": 18.71,
+      "end": 18.78,
+      "value": "C"
+    },
+    {
+      "start": 18.78,
+      "end": 18.86,
+      "value": "B"
+    },
+    {
+      "start": 18.86,
+      "end": 18.95,
+      "value": "C"
+    },
+    {
+      "start": 18.95,
+      "end": 19.11,
+      "value": "B"
+    },
+    {
+      "start": 19.11,
+      "end": 19.35,
+      "value": "C"
+    },
+    {
+      "start": 19.35,
+      "end": 19.5,
+      "value": "A"
+    },
+    {
+      "start": 19.5,
+      "end": 19.65,
+      "value": "B"
+    },
+    {
+      "start": 19.65,
+      "end": 19.73,
+      "value": "C"
+    },
+    {
+      "start": 19.73,
+      "end": 19.81,
+      "value": "E"
+    },
+    {
+      "start": 19.81,
+      "end": 19.89,
+      "value": "G"
+    },
+    {
+      "start": 19.89,
+      "end": 20.16,
+      "value": "B"
+    },
+    {
+      "start": 20.16,
+      "end": 20.3,
+      "value": "E"
+    },
+    {
+      "start": 20.3,
+      "end": 20.41,
+      "value": "C"
+    },
+    {
+      "start": 20.41,
+      "end": 20.52,
+      "value": "B"
+    },
+    {
+      "start": 20.52,
+      "end": 20.78,
+      "value": "F"
+    },
+    {
+      "start": 20.78,
+      "end": 21.11,
+      "value": "C"
+    },
+    {
+      "start": 21.11,
+      "end": 21.4,
+      "value": "B"
+    },
+    {
+      "start": 21.4,
+      "end": 21.61,
+      "value": "C"
+    },
+    {
+      "start": 21.61,
+      "end": 21.73,
+      "value": "E"
+    },
+    {
+      "start": 21.73,
+      "end": 21.89,
+      "value": "B"
+    },
+    {
+      "start": 21.89,
+      "end": 21.98,
+      "value": "C"
+    },
+    {
+      "start": 21.98,
+      "end": 22.07,
+      "value": "B"
+    },
+    {
+      "start": 22.07,
+      "end": 22.17,
+      "value": "E"
+    },
+    {
+      "start": 22.17,
+      "end": 22.28,
+      "value": "B"
+    },
+    {
+      "start": 22.28,
+      "end": 22.56,
+      "value": "C"
+    },
+    {
+      "start": 22.56,
+      "end": 22.66,
+      "value": "A"
+    },
+    {
+      "start": 22.66,
+      "end": 22.87,
+      "value": "C"
+    },
+    {
+      "start": 22.87,
+      "end": 23.0,
+      "value": "X"
+    },
+    {
+      "start": 23.0,
+      "end": 23.11,
+      "value": "C"
+    },
+    {
+      "start": 23.11,
+      "end": 23.35,
+      "value": "B"
+    },
+    {
+      "start": 23.35,
+      "end": 23.44,
+      "value": "C"
+    },
+    {
+      "start": 23.44,
+      "end": 23.5,
+      "value": "A"
+    },
+    {
+      "start": 23.5,
+      "end": 23.61,
+      "value": "C"
+    },
+    {
+      "start": 23.61,
+      "end": 23.77,
+      "value": "B"
+    },
+    {
+      "start": 23.77,
+      "end": 23.94,
+      "value": "F"
+    },
+    {
+      "start": 23.94,
+      "end": 24.05,
+      "value": "C"
+    },
+    {
+      "start": 24.05,
+      "end": 24.13,
+      "value": "H"
+    },
+    {
+      "start": 24.13,
+      "end": 24.24,
+      "value": "B"
+    },
+    {
+      "start": 24.24,
+      "end": 24.33,
+      "value": "E"
+    },
+    {
+      "start": 24.33,
+      "end": 24.56,
+      "value": "C"
+    },
+    {
+      "start": 24.56,
+      "end": 24.62,
+      "value": "A"
+    },
+    {
+      "start": 24.62,
+      "end": 24.7,
+      "value": "C"
+    },
+    {
+      "start": 24.7,
+      "end": 24.79,
+      "value": "E"
+    },
+    {
+      "start": 24.79,
+      "end": 24.88,
+      "value": "B"
+    },
+    {
+      "start": 24.88,
+      "end": 24.94,
+      "value": "A"
+    },
+    {
+      "start": 24.94,
+      "end": 25.16,
+      "value": "B"
+    },
+    {
+      "start": 25.16,
+      "end": 25.31,
+      "value": "C"
+    },
+    {
+      "start": 25.31,
+      "end": 25.63,
+      "value": "X"
+    },
+    {
+      "start": 25.63,
+      "end": 25.81,
+      "value": "C"
+    },
+    {
+      "start": 25.81,
+      "end": 25.87,
+      "value": "A"
+    },
+    {
+      "start": 25.87,
+      "end": 25.93,
+      "value": "C"
+    },
+    {
+      "start": 25.93,
+      "end": 26.08,
+      "value": "B"
+    },
+    {
+      "start": 26.08,
+      "end": 26.14,
+      "value": "C"
+    },
+    {
+      "start": 26.14,
+      "end": 26.25,
+      "value": "B"
+    },
+    {
+      "start": 26.25,
+      "end": 26.31,
+      "value": "A"
+    },
+    {
+      "start": 26.31,
+      "end": 26.39,
+      "value": "C"
+    },
+    {
+      "start": 26.39,
+      "end": 26.55,
+      "value": "B"
+    },
+    {
+      "start": 26.55,
+      "end": 26.63,
+      "value": "E"
+    },
+    {
+      "start": 26.63,
+      "end": 26.83,
+      "value": "C"
+    },
+    {
+      "start": 26.83,
+      "end": 26.97,
+      "value": "B"
+    },
+    {
+      "start": 26.97,
+      "end": 27.04,
+      "value": "C"
+    },
+    {
+      "start": 27.04,
+      "end": 27.31,
+      "value": "B"
+    },
+    {
+      "start": 27.31,
+      "end": 27.46,
+      "value": "D"
+    },
+    {
+      "start": 27.46,
+      "end": 27.67,
+      "value": "B"
+    },
+    {
+      "start": 27.67,
+      "end": 27.74,
+      "value": "X"
+    },
+    {
+      "start": 27.74,
+      "end": 27.89,
+      "value": "D"
+    },
+    {
+      "start": 27.89,
+      "end": 27.98,
+      "value": "H"
+    },
+    {
+      "start": 27.98,
+      "end": 28.37,
+      "value": "E"
+    },
+    {
+      "start": 28.37,
+      "end": 28.44,
+      "value": "C"
+    },
+    {
+      "start": 28.44,
+      "end": 28.53,
+      "value": "H"
+    },
+    {
+      "start": 28.53,
+      "end": 28.59,
+      "value": "A"
+    },
+    {
+      "start": 28.59,
+      "end": 28.69,
+      "value": "E"
+    },
+    {
+      "start": 28.69,
+      "end": 28.88,
+      "value": "B"
+    },
+    {
+      "start": 28.88,
+      "end": 29.05,
+      "value": "C"
+    },
+    {
+      "start": 29.05,
+      "end": 29.38,
+      "value": "X"
+    },
+    {
+      "start": 29.38,
+      "end": 29.67,
+      "value": "A"
+    },
+    {
+      "start": 29.67,
+      "end": 29.9,
+      "value": "B"
+    },
+    {
+      "start": 29.9,
+      "end": 30.12,
+      "value": "D"
+    },
+    {
+      "start": 30.12,
+      "end": 30.21,
+      "value": "C"
+    },
+    {
+      "start": 30.21,
+      "end": 30.29,
+      "value": "B"
+    },
+    {
+      "start": 30.29,
+      "end": 30.35,
+      "value": "G"
+    },
+    {
+      "start": 30.35,
+      "end": 30.5,
+      "value": "B"
+    },
+    {
+      "start": 30.5,
+      "end": 30.57,
+      "value": "C"
+    },
+    {
+      "start": 30.57,
+      "end": 30.79,
+      "value": "B"
+    },
+    {
+      "start": 30.79,
+      "end": 30.85,
+      "value": "G"
+    },
+    {
+      "start": 30.85,
+      "end": 30.92,
+      "value": "E"
+    },
+    {
+      "start": 30.92,
+      "end": 31.04,
+      "value": "B"
+    },
+    {
+      "start": 31.04,
+      "end": 31.21,
+      "value": "F"
+    },
+    {
+      "start": 31.21,
+      "end": 31.29,
+      "value": "H"
+    },
+    {
+      "start": 31.29,
+      "end": 31.36,
+      "value": "A"
+    },
+    {
+      "start": 31.36,
+      "end": 31.48,
+      "value": "E"
+    },
+    {
+      "start": 31.48,
+      "end": 31.64,
+      "value": "B"
+    },
+    {
+      "start": 31.64,
+      "end": 32.15,
+      "value": "C"
+    },
+    {
+      "start": 32.15,
+      "end": 32.27,
+      "value": "F"
+    },
+    {
+      "start": 32.27,
+      "end": 32.87,
+      "value": "B"
+    },
+    {
+      "start": 32.87,
+      "end": 32.94,
+      "value": "C"
+    },
+    {
+      "start": 32.94,
+      "end": 33.06,
+      "value": "B"
+    },
+    {
+      "start": 33.06,
+      "end": 33.13,
+      "value": "E"
+    },
+    {
+      "start": 33.13,
+      "end": 33.26,
+      "value": "F"
+    },
+    {
+      "start": 33.26,
+      "end": 33.38,
+      "value": "B"
+    },
+    {
+      "start": 33.38,
+      "end": 33.51,
+      "value": "E"
+    },
+    {
+      "start": 33.51,
+      "end": 33.62,
+      "value": "C"
+    },
+    {
+      "start": 33.62,
+      "end": 33.7,
+      "value": "B"
+    },
+    {
+      "start": 33.7,
+      "end": 33.79,
+      "value": "C"
+    },
+    {
+      "start": 33.79,
+      "end": 33.9,
+      "value": "A"
+    },
+    {
+      "start": 33.9,
+      "end": 34.06,
+      "value": "B"
+    },
+    {
+      "start": 34.06,
+      "end": 34.22,
+      "value": "C"
+    },
+    {
+      "start": 34.22,
+      "end": 34.35,
+      "value": "B"
+    },
+    {
+      "start": 34.35,
+      "end": 34.45,
+      "value": "C"
+    },
+    {
+      "start": 34.45,
+      "end": 34.57,
+      "value": "H"
+    },
+    {
+      "start": 34.57,
+      "end": 34.77,
+      "value": "B"
+    },
+    {
+      "start": 34.77,
+      "end": 34.85,
+      "value": "E"
+    },
+    {
+      "start": 34.85,
+      "end": 34.95,
+      "value": "B"
+    },
+    {
+      "start": 34.95,
+      "end": 35.22,
+      "value": "C"
+    },
+    {
+      "start": 35.22,
+      "end": 35.28,
+      "value": "G"
+    },
+    {
+      "start": 35.28,
+      "end": 35.41,
+      "value": "D"
+    },
+    {
+      "start": 35.41,
+      "end": 35.51,
+      "value": "H"
+    },
+    {
+      "start": 35.51,
+      "end": 35.67,
+      "value": "C"
+    },
+    {
+      "start": 35.67,
+      "end": 36.04,
+      "value": "X"
+    },
+    {
+      "start": 36.04,
+      "end": 36.2,
+      "value": "C"
+    },
+    {
+      "start": 36.2,
+      "end": 36.29,
+      "value": "A"
+    },
+    {
+      "start": 36.29,
+      "end": 36.45,
+      "value": "D"
+    },
+    {
+      "start": 36.45,
+      "end": 36.68,
+      "value": "B"
+    },
+    {
+      "start": 36.68,
+      "end": 36.85,
+      "value": "C"
+    },
+    {
+      "start": 36.85,
+      "end": 37.0,
+      "value": "F"
+    },
+    {
+      "start": 37.0,
+      "end": 37.06,
+      "value": "C"
+    },
+    {
+      "start": 37.06,
+      "end": 37.15,
+      "value": "H"
+    },
+    {
+      "start": 37.15,
+      "end": 37.21,
+      "value": "A"
+    },
+    {
+      "start": 37.21,
+      "end": 37.33,
+      "value": "C"
+    },
+    {
+      "start": 37.33,
+      "end": 37.47,
+      "value": "B"
+    },
+    {
+      "start": 37.47,
+      "end": 37.67,
+      "value": "C"
+    },
+    {
+      "start": 37.67,
+      "end": 38.06,
+      "value": "X"
+    },
+    {
+      "start": 38.06,
+      "end": 38.29,
+      "value": "B"
+    },
+    {
+      "start": 38.29,
+      "end": 38.35,
+      "value": "G"
+    },
+    {
+      "start": 38.35,
+      "end": 38.46,
+      "value": "B"
+    },
+    {
+      "start": 38.46,
+      "end": 38.57,
+      "value": "C"
+    },
+    {
+      "start": 38.57,
+      "end": 39.0,
+      "value": "B"
+    },
+    {
+      "start": 39.0,
+      "end": 39.23,
+      "value": "E"
+    },
+    {
+      "start": 39.23,
+      "end": 39.4,
+      "value": "H"
+    },
+    {
+      "start": 39.4,
+      "end": 39.6,
+      "value": "E"
+    },
+    {
+      "start": 39.6,
+      "end": 39.67,
+      "value": "B"
+    },
+    {
+      "start": 39.67,
+      "end": 39.75,
+      "value": "E"
+    },
+    {
+      "start": 39.75,
+      "end": 39.91,
+      "value": "B"
+    },
+    {
+      "start": 39.91,
+      "end": 40.0,
+      "value": "E"
+    },
+    {
+      "start": 40.0,
+      "end": 40.32,
+      "value": "B"
+    },
+    {
+      "start": 40.32,
+      "end": 40.44,
+      "value": "D"
+    },
+    {
+      "start": 40.44,
+      "end": 40.54,
+      "value": "H"
+    },
+    {
+      "start": 40.54,
+      "end": 40.82,
+      "value": "B"
+    },
+    {
+      "start": 40.82,
+      "end": 41.06,
+      "value": "X"
+    },
+    {
+      "start": 41.06,
+      "end": 41.2,
+      "value": "C"
+    },
+    {
+      "start": 41.2,
+      "end": 41.33,
+      "value": "B"
+    },
+    {
+      "start": 41.33,
+      "end": 41.43,
+      "value": "C"
+    },
+    {
+      "start": 41.43,
+      "end": 41.51,
+      "value": "A"
+    },
+    {
+      "start": 41.51,
+      "end": 41.58,
+      "value": "C"
+    },
+    {
+      "start": 41.58,
+      "end": 41.77,
+      "value": "E"
+    },
+    {
+      "start": 41.77,
+      "end": 41.86,
+      "value": "C"
+    },
+    {
+      "start": 41.86,
+      "end": 41.97,
+      "value": "B"
+    },
+    {
+      "start": 41.97,
+      "end": 42.11,
+      "value": "C"
+    },
+    {
+      "start": 42.11,
+      "end": 42.27,
+      "value": "E"
+    },
+    {
+      "start": 42.27,
+      "end": 42.41,
+      "value": "H"
+    },
+    {
+      "start": 42.41,
+      "end": 42.55,
+      "value": "B"
+    },
+    {
+      "start": 42.55,
+      "end": 42.79,
+      "value": "A"
+    },
+    {
+      "start": 42.79,
+      "end": 42.87,
+      "value": "E"
+    },
+    {
+      "start": 42.87,
+      "end": 43.2,
+      "value": "B"
+    },
+    {
+      "start": 43.2,
+      "end": 43.32,
+      "value": "D"
+    },
+    {
+      "start": 43.32,
+      "end": 43.48,
+      "value": "B"
+    },
+    {
+      "start": 43.48,
+      "end": 43.68,
+      "value": "C"
+    },
+    {
+      "start": 43.68,
+      "end": 43.76,
+      "value": "X"
+    },
+    {
+      "start": 43.76,
+      "end": 43.91,
+      "value": "C"
+    },
+    {
+      "start": 43.91,
+      "end": 44.12,
+      "value": "B"
+    },
+    {
+      "start": 44.12,
+      "end": 44.25,
+      "value": "C"
+    },
+    {
+      "start": 44.25,
+      "end": 44.41,
+      "value": "H"
+    },
+    {
+      "start": 44.41,
+      "end": 44.62,
+      "value": "E"
+    },
+    {
+      "start": 44.62,
+      "end": 44.69,
+      "value": "X"
+    },
+    {
+      "start": 44.69,
+      "end": 44.79,
+      "value": "A"
+    },
+    {
+      "start": 44.79,
+      "end": 44.91,
+      "value": "B"
+    },
+    {
+      "start": 44.91,
+      "end": 45.08,
+      "value": "C"
+    },
+    {
+      "start": 45.08,
+      "end": 45.14,
+      "value": "G"
+    },
+    {
+      "start": 45.14,
+      "end": 45.35,
+      "value": "C"
+    },
+    {
+      "start": 45.35,
+      "end": 45.42,
+      "value": "X"
+    },
+    {
+      "start": 45.42,
+      "end": 45.58,
+      "value": "B"
+    },
+    {
+      "start": 45.58,
+      "end": 45.68,
+      "value": "C"
+    },
+    {
+      "start": 45.68,
+      "end": 45.75,
+      "value": "A"
+    },
+    {
+      "start": 45.75,
+      "end": 45.89,
+      "value": "C"
+    },
+    {
+      "start": 45.89,
+      "end": 46.04,
+      "value": "H"
+    },
+    {
+      "start": 46.04,
+      "end": 46.17,
+      "value": "C"
+    },
+    {
+      "start": 46.17,
+      "end": 46.36,
+      "value": "X"
+    },
+    {
+      "start": 46.36,
+      "end": 46.6,
+      "value": "E"
+    },
+    {
+      "start": 46.6,
+      "end": 46.81,
+      "value": "B"
+    },
+    {
+      "start": 46.81,
+      "end": 47.01,
+      "value": "C"
+    },
+    {
+      "start": 47.01,
+      "end": 47.12,
+      "value": "X"
+    },
+    {
+      "start": 47.12,
+      "end": 47.39,
+      "value": "B"
+    },
+    {
+      "start": 47.39,
+      "end": 47.45,
+      "value": "E"
+    },
+    {
+      "start": 47.45,
+      "end": 47.86,
+      "value": "B"
+    },
+    {
+      "start": 47.86,
+      "end": 47.92,
+      "value": "X"
+    },
+    {
+      "start": 47.92,
+      "end": 48.08,
+      "value": "C"
+    },
+    {
+      "start": 48.08,
+      "end": 48.23,
+      "value": "A"
+    },
+    {
+      "start": 48.23,
+      "end": 48.29,
+      "value": "E"
+    },
+    {
+      "start": 48.29,
+      "end": 48.43,
+      "value": "B"
+    },
+    {
+      "start": 48.43,
+      "end": 48.5,
+      "value": "C"
+    },
+    {
+      "start": 48.5,
+      "end": 48.56,
+      "value": "A"
+    },
+    {
+      "start": 48.56,
+      "end": 48.66,
+      "value": "D"
+    },
+    {
+      "start": 48.66,
+      "end": 48.93,
+      "value": "B"
+    },
+    {
+      "start": 48.93,
+      "end": 48.99,
+      "value": "C"
+    },
+    {
+      "start": 48.99,
+      "end": 49.08,
+      "value": "B"
+    },
+    {
+      "start": 49.08,
+      "end": 49.18,
+      "value": "E"
+    },
+    {
+      "start": 49.18,
+      "end": 49.32,
+      "value": "C"
+    },
+    {
+      "start": 49.32,
+      "end": 49.48,
+      "value": "B"
+    },
+    {
+      "start": 49.48,
+      "end": 49.68,
+      "value": "E"
+    },
+    {
+      "start": 49.68,
+      "end": 50.04,
+      "value": "X"
+    },
+    {
+      "start": 50.04,
+      "end": 50.17,
+      "value": "B"
+    },
+    {
+      "start": 50.17,
+      "end": 50.51,
+      "value": "E"
+    },
+    {
+      "start": 50.51,
+      "end": 50.58,
+      "value": "A"
+    },
+    {
+      "start": 50.58,
+      "end": 50.74,
+      "value": "B"
+    },
+    {
+      "start": 50.74,
+      "end": 50.88,
+      "value": "F"
+    },
+    {
+      "start": 50.88,
+      "end": 50.95,
+      "value": "E"
+    },
+    {
+      "start": 50.95,
+      "end": 51.13,
+      "value": "B"
+    },
+    {
+      "start": 51.13,
+      "end": 51.29,
+      "value": "C"
+    },
+    {
+      "start": 51.29,
+      "end": 51.36,
+      "value": "G"
+    },
+    {
+      "start": 51.36,
+      "end": 51.49,
+      "value": "D"
+    },
+    {
+      "start": 51.49,
+      "end": 51.6,
+      "value": "H"
+    },
+    {
+      "start": 51.6,
+      "end": 51.78,
+      "value": "C"
+    },
+    {
+      "start": 51.78,
+      "end": 52.08,
+      "value": "X"
+    },
+    {
+      "start": 52.08,
+      "end": 52.21,
+      "value": "C"
+    },
+    {
+      "start": 52.21,
+      "end": 52.4,
+      "value": "F"
+    },
+    {
+      "start": 52.4,
+      "end": 52.61,
+      "value": "B"
+    },
+    {
+      "start": 52.61,
+      "end": 52.78,
+      "value": "E"
+    },
+    {
+      "start": 52.78,
+      "end": 52.91,
+      "value": "A"
+    },
+    {
+      "start": 52.91,
+      "end": 53.04,
+      "value": "C"
+    },
+    {
+      "start": 53.04,
+      "end": 53.19,
+      "value": "E"
+    },
+    {
+      "start": 53.19,
+      "end": 53.38,
+      "value": "B"
+    },
+    {
+      "start": 53.38,
+      "end": 53.55,
+      "value": "C"
+    },
+    {
+      "start": 53.55,
+      "end": 53.61,
+      "value": "A"
+    },
+    {
+      "start": 53.61,
+      "end": 53.67,
+      "value": "C"
+    },
+    {
+      "start": 53.67,
+      "end": 53.77,
+      "value": "B"
+    },
+    {
+      "start": 53.77,
+      "end": 54.29,
+      "value": "C"
+    },
+    {
+      "start": 54.29,
+      "end": 54.35,
+      "value": "A"
+    },
+    {
+      "start": 54.35,
+      "end": 54.43,
+      "value": "C"
+    },
+    {
+      "start": 54.43,
+      "end": 54.51,
+      "value": "A"
+    },
+    {
+      "start": 54.51,
+      "end": 54.6,
+      "value": "G"
+    },
+    {
+      "start": 54.6,
+      "end": 54.75,
+      "value": "D"
+    },
+    {
+      "start": 54.75,
+      "end": 55.01,
+      "value": "E"
+    },
+    {
+      "start": 55.01,
+      "end": 55.3,
+      "value": "B"
+    },
+    {
+      "start": 55.3,
+      "end": 55.64,
+      "value": "X"
+    },
+    {
+      "start": 55.64,
+      "end": 55.74,
+      "value": "A"
+    },
+    {
+      "start": 55.74,
+      "end": 55.8,
+      "value": "C"
+    },
+    {
+      "start": 55.8,
+      "end": 55.97,
+      "value": "B"
+    },
+    {
+      "start": 55.97,
+      "end": 56.31,
+      "value": "E"
+    },
+    {
+      "start": 56.31,
+      "end": 56.38,
+      "value": "A"
+    },
+    {
+      "start": 56.38,
+      "end": 56.46,
+      "value": "C"
+    },
+    {
+      "start": 56.46,
+      "end": 56.62,
+      "value": "E"
+    },
+    {
+      "start": 56.62,
+      "end": 56.69,
+      "value": "X"
+    },
+    {
+      "start": 56.69,
+      "end": 57.13,
+      "value": "B"
+    },
+    {
+      "start": 57.13,
+      "end": 57.2,
+      "value": "E"
+    },
+    {
+      "start": 57.2,
+      "end": 57.25,
+      "value": "G"
+    },
+    {
+      "start": 57.25,
+      "end": 57.32,
+      "value": "C"
+    },
+    {
+      "start": 57.32,
+      "end": 57.41,
+      "value": "E"
+    },
+    {
+      "start": 57.41,
+      "end": 57.72,
+      "value": "F"
+    },
+    {
+      "start": 57.72,
+      "end": 57.97,
+      "value": "B"
+    },
+    {
+      "start": 57.97,
+      "end": 58.11,
+      "value": "F"
+    },
+    {
+      "start": 58.11,
+      "end": 58.25,
+      "value": "B"
+    },
+    {
+      "start": 58.25,
+      "end": 58.35,
+      "value": "A"
+    },
+    {
+      "start": 58.35,
+      "end": 58.51,
+      "value": "D"
+    },
+    {
+      "start": 58.51,
+      "end": 58.79,
+      "value": "B"
+    },
+    {
+      "start": 58.79,
+      "end": 59.13,
+      "value": "X"
+    },
+    {
+      "start": 59.13,
+      "end": 59.21,
+      "value": "A"
+    },
+    {
+      "start": 59.21,
+      "end": 59.28,
+      "value": "C"
+    },
+    {
+      "start": 59.28,
+      "end": 59.43,
+      "value": "F"
+    },
+    {
+      "start": 59.43,
+      "end": 59.65,
+      "value": "E"
+    },
+    {
+      "start": 59.65,
+      "end": 60.01,
+      "value": "B"
+    },
+    {
+      "start": 60.01,
+      "end": 60.16,
+      "value": "E"
+    },
+    {
+      "start": 60.16,
+      "end": 60.32,
+      "value": "B"
+    },
+    {
+      "start": 60.32,
+      "end": 60.69,
+      "value": "E"
+    },
+    {
+      "start": 60.69,
+      "end": 60.77,
+      "value": "H"
+    },
+    {
+      "start": 60.77,
+      "end": 60.9,
+      "value": "C"
+    },
+    {
+      "start": 60.9,
+      "end": 61.06,
+      "value": "B"
+    },
+    {
+      "start": 61.06,
+      "end": 61.17,
+      "value": "A"
+    },
+    {
+      "start": 61.17,
+      "end": 61.28,
+      "value": "D"
+    },
+    {
+      "start": 61.28,
+      "end": 61.56,
+      "value": "B"
+    },
+    {
+      "start": 61.56,
+      "end": 61.63,
+      "value": "C"
+    },
+    {
+      "start": 61.63,
+      "end": 61.71,
+      "value": "E"
+    },
+    {
+      "start": 61.71,
+      "end": 62.0,
+      "value": "B"
+    },
+    {
+      "start": 62.0,
+      "end": 62.06,
+      "value": "E"
+    },
+    {
+      "start": 62.06,
+      "end": 62.12,
+      "value": "A"
+    },
+    {
+      "start": 62.12,
+      "end": 62.63,
+      "value": "C"
+    },
+    {
+      "start": 62.63,
+      "end": 62.85,
+      "value": "X"
+    },
+    {
+      "start": 62.85,
+      "end": 63.05,
+      "value": "B"
+    },
+    {
+      "start": 63.05,
+      "end": 63.11,
+      "value": "G"
+    },
+    {
+      "start": 63.11,
+      "end": 63.2,
+      "value": "C"
+    },
+    {
+      "start": 63.2,
+      "end": 63.33,
+      "value": "B"
+    },
+    {
+      "start": 63.33,
+      "end": 63.4,
+      "value": "C"
+    },
+    {
+      "start": 63.4,
+      "end": 63.56,
+      "value": "E"
+    },
+    {
+      "start": 63.56,
+      "end": 63.69,
+      "value": "G"
+    },
+    {
+      "start": 63.69,
+      "end": 63.91,
+      "value": "B"
+    },
+    {
+      "start": 63.91,
+      "end": 64.08,
+      "value": "D"
+    },
+    {
+      "start": 64.08,
+      "end": 64.3,
+      "value": "B"
+    },
+    {
+      "start": 64.3,
+      "end": 64.74,
+      "value": "X"
+    },
+    {
+      "start": 64.74,
+      "end": 64.87,
+      "value": "E"
+    },
+    {
+      "start": 64.87,
+      "end": 65.22,
+      "value": "B"
+    },
+    {
+      "start": 65.22,
+      "end": 65.38,
+      "value": "E"
+    },
+    {
+      "start": 65.38,
+      "end": 65.55,
+      "value": "C"
+    },
+    {
+      "start": 65.55,
+      "end": 65.79,
+      "value": "B"
+    },
+    {
+      "start": 65.79,
+      "end": 65.99,
+      "value": "C"
+    },
+    {
+      "start": 65.99,
+      "end": 66.17,
+      "value": "B"
+    },
+    {
+      "start": 66.17,
+      "end": 66.26,
+      "value": "C"
+    },
+    {
+      "start": 66.26,
+      "end": 66.39,
+      "value": "A"
+    },
+    {
+      "start": 66.39,
+      "end": 66.58,
+      "value": "B"
+    },
+    {
+      "start": 66.58,
+      "end": 66.72,
+      "value": "D"
+    },
+    {
+      "start": 66.72,
+      "end": 66.93,
+      "value": "B"
+    },
+    {
+      "start": 66.93,
+      "end": 67.29,
+      "value": "X"
+    },
+    {
+      "start": 67.29,
+      "end": 67.49,
+      "value": "H"
+    },
+    {
+      "start": 67.49,
+      "end": 67.58,
+      "value": "A"
+    },
+    {
+      "start": 67.58,
+      "end": 67.68,
+      "value": "C"
+    },
+    {
+      "start": 67.68,
+      "end": 67.88,
+      "value": "B"
+    },
+    {
+      "start": 67.88,
+      "end": 67.94,
+      "value": "C"
+    },
+    {
+      "start": 67.94,
+      "end": 68.05,
+      "value": "B"
+    },
+    {
+      "start": 68.05,
+      "end": 68.11,
+      "value": "A"
+    },
+    {
+      "start": 68.11,
+      "end": 68.23,
+      "value": "C"
+    },
+    {
+      "start": 68.23,
+      "end": 68.35,
+      "value": "B"
+    },
+    {
+      "start": 68.35,
+      "end": 68.44,
+      "value": "G"
+    },
+    {
+      "start": 68.44,
+      "end": 68.63,
+      "value": "F"
+    },
+    {
+      "start": 68.63,
+      "end": 68.73,
+      "value": "B"
+    },
+    {
+      "start": 68.73,
+      "end": 68.91,
+      "value": "D"
+    },
+    {
+      "start": 68.91,
+      "end": 69.1,
+      "value": "C"
+    },
+    {
+      "start": 69.1,
+      "end": 69.2,
+      "value": "G"
+    },
+    {
+      "start": 69.2,
+      "end": 69.27,
+      "value": "C"
+    },
+    {
+      "start": 69.27,
+      "end": 69.37,
+      "value": "B"
+    },
+    {
+      "start": 69.37,
+      "end": 69.5,
+      "value": "E"
+    },
+    {
+      "start": 69.5,
+      "end": 69.58,
+      "value": "G"
+    },
+    {
+      "start": 69.58,
+      "end": 69.78,
+      "value": "B"
+    },
+    {
+      "start": 69.78,
+      "end": 69.87,
+      "value": "C"
+    },
+    {
+      "start": 69.87,
+      "end": 69.95,
+      "value": "B"
+    },
+    {
+      "start": 69.95,
+      "end": 70.01,
+      "value": "C"
+    },
+    {
+      "start": 70.01,
+      "end": 70.19,
+      "value": "H"
+    },
+    {
+      "start": 70.19,
+      "end": 70.62,
+      "value": "B"
+    },
+    {
+      "start": 70.62,
+      "end": 70.73,
+      "value": "D"
+    },
+    {
+      "start": 70.73,
+      "end": 70.9,
+      "value": "B"
+    },
+    {
+      "start": 70.9,
+      "end": 71.09,
+      "value": "C"
+    },
+    {
+      "start": 71.09,
+      "end": 71.41,
+      "value": "X"
+    },
+    {
+      "start": 71.41,
+      "end": 71.61,
+      "value": "F"
+    },
+    {
+      "start": 71.61,
+      "end": 71.67,
+      "value": "C"
+    },
+    {
+      "start": 71.67,
+      "end": 71.74,
+      "value": "B"
+    },
+    {
+      "start": 71.74,
+      "end": 71.84,
+      "value": "F"
+    },
+    {
+      "start": 71.84,
+      "end": 71.97,
+      "value": "D"
+    },
+    {
+      "start": 71.97,
+      "end": 72.09,
+      "value": "B"
+    },
+    {
+      "start": 72.09,
+      "end": 72.19,
+      "value": "C"
+    },
+    {
+      "start": 72.19,
+      "end": 72.42,
+      "value": "B"
+    },
+    {
+      "start": 72.42,
+      "end": 72.53,
+      "value": "G"
+    },
+    {
+      "start": 72.53,
+      "end": 72.66,
+      "value": "E"
+    },
+    {
+      "start": 72.66,
+      "end": 72.78,
+      "value": "B"
+    },
+    {
+      "start": 72.78,
+      "end": 72.84,
+      "value": "C"
+    },
+    {
+      "start": 72.84,
+      "end": 72.92,
+      "value": "E"
+    },
+    {
+      "start": 72.92,
+      "end": 73.01,
+      "value": "B"
+    },
+    {
+      "start": 73.01,
+      "end": 73.07,
+      "value": "A"
+    },
+    {
+      "start": 73.07,
+      "end": 73.28,
+      "value": "B"
+    },
+    {
+      "start": 73.28,
+      "end": 73.37,
+      "value": "C"
+    },
+    {
+      "start": 73.37,
+      "end": 74.17,
+      "value": "B"
+    },
+    {
+      "start": 74.17,
+      "end": 74.24,
+      "value": "E"
+    },
+    {
+      "start": 74.24,
+      "end": 74.35,
+      "value": "A"
+    },
+    {
+      "start": 74.35,
+      "end": 74.47,
+      "value": "E"
+    },
+    {
+      "start": 74.47,
+      "end": 74.65,
+      "value": "B"
+    },
+    {
+      "start": 74.65,
+      "end": 74.82,
+      "value": "C"
+    },
+    {
+      "start": 74.82,
+      "end": 75.09,
+      "value": "X"
+    },
+    {
+      "start": 75.09,
+      "end": 75.33,
+      "value": "F"
+    },
+    {
+      "start": 75.33,
+      "end": 75.45,
+      "value": "C"
+    },
+    {
+      "start": 75.45,
+      "end": 75.73,
+      "value": "B"
+    },
+    {
+      "start": 75.73,
+      "end": 75.81,
+      "value": "C"
+    },
+    {
+      "start": 75.81,
+      "end": 75.93,
+      "value": "B"
+    },
+    {
+      "start": 75.93,
+      "end": 76.1,
+      "value": "C"
+    },
+    {
+      "start": 76.1,
+      "end": 76.18,
+      "value": "G"
+    },
+    {
+      "start": 76.18,
+      "end": 76.37,
+      "value": "B"
+    },
+    {
+      "start": 76.37,
+      "end": 76.54,
+      "value": "D"
+    },
+    {
+      "start": 76.54,
+      "end": 76.74,
+      "value": "C"
+    },
+    {
+      "start": 76.74,
+      "end": 76.92,
+      "value": "X"
+    },
+    {
+      "start": 76.92,
+      "end": 77.17,
+      "value": "D"
+    },
+    {
+      "start": 77.17,
+      "end": 77.25,
+      "value": "H"
+    },
+    {
+      "start": 77.25,
+      "end": 77.5,
+      "value": "B"
+    },
+    {
+      "start": 77.5,
+      "end": 77.67,
+      "value": "C"
+    },
+    {
+      "start": 77.67,
+      "end": 77.76,
+      "value": "E"
+    },
+    {
+      "start": 77.76,
+      "end": 77.95,
+      "value": "B"
+    },
+    {
+      "start": 77.95,
+      "end": 78.35,
+      "value": "C"
+    },
+    {
+      "start": 78.35,
+      "end": 78.44,
+      "value": "B"
+    },
+    {
+      "start": 78.44,
+      "end": 78.51,
+      "value": "C"
+    },
+    {
+      "start": 78.51,
+      "end": 78.63,
+      "value": "B"
+    },
+    {
+      "start": 78.63,
+      "end": 78.78,
+      "value": "D"
+    },
+    {
+      "start": 78.78,
+      "end": 78.98,
+      "value": "C"
+    },
+    {
+      "start": 78.98,
+      "end": 79.35,
+      "value": "X"
+    },
+    {
+      "start": 79.35,
+      "end": 79.52,
+      "value": "C"
+    },
+    {
+      "start": 79.52,
+      "end": 79.62,
+      "value": "B"
+    },
+    {
+      "start": 79.62,
+      "end": 79.71,
+      "value": "E"
+    },
+    {
+      "start": 79.71,
+      "end": 79.86,
+      "value": "C"
+    },
+    {
+      "start": 79.86,
+      "end": 79.99,
+      "value": "F"
+    },
+    {
+      "start": 79.99,
+      "end": 80.06,
+      "value": "C"
+    },
+    {
+      "start": 80.06,
+      "end": 80.32,
+      "value": "B"
+    },
+    {
+      "start": 80.32,
+      "end": 80.76,
+      "value": "C"
+    },
+    {
+      "start": 80.76,
+      "end": 80.86,
+      "value": "X"
+    },
+    {
+      "start": 80.86,
+      "end": 81.13,
+      "value": "B"
+    },
+    {
+      "start": 81.13,
+      "end": 81.19,
+      "value": "G"
+    },
+    {
+      "start": 81.19,
+      "end": 81.34,
+      "value": "F"
+    },
+    {
+      "start": 81.34,
+      "end": 81.43,
+      "value": "E"
+    },
+    {
+      "start": 81.43,
+      "end": 81.57,
+      "value": "B"
+    },
+    {
+      "start": 81.57,
+      "end": 81.64,
+      "value": "A"
+    },
+    {
+      "start": 81.64,
+      "end": 81.77,
+      "value": "F"
+    },
+    {
+      "start": 81.77,
+      "end": 82.07,
+      "value": "B"
+    },
+    {
+      "start": 82.07,
+      "end": 82.13,
+      "value": "G"
+    },
+    {
+      "start": 82.13,
+      "end": 82.41,
+      "value": "B"
+    },
+    {
+      "start": 82.41,
+      "end": 82.54,
+      "value": "D"
+    },
+    {
+      "start": 82.54,
+      "end": 82.65,
+      "value": "C"
+    },
+    {
+      "start": 82.65,
+      "end": 82.76,
+      "value": "B"
+    },
+    {
+      "start": 82.76,
+      "end": 82.85,
+      "value": "C"
+    },
+    {
+      "start": 82.85,
+      "end": 82.96,
+      "value": "B"
+    },
+    {
+      "start": 82.96,
+      "end": 83.24,
+      "value": "C"
+    },
+    {
+      "start": 83.24,
+      "end": 83.47,
+      "value": "E"
+    },
+    {
+      "start": 83.47,
+      "end": 83.57,
+      "value": "G"
+    },
+    {
+      "start": 83.57,
+      "end": 83.8,
+      "value": "B"
+    },
+    {
+      "start": 83.8,
+      "end": 83.95,
+      "value": "C"
+    },
+    {
+      "start": 83.95,
+      "end": 84.4,
+      "value": "X"
+    },
+    {
+      "start": 84.4,
+      "end": 84.51,
+      "value": "C"
+    },
+    {
+      "start": 84.51,
+      "end": 84.58,
+      "value": "B"
+    },
+    {
+      "start": 84.58,
+      "end": 84.64,
+      "value": "G"
+    },
+    {
+      "start": 84.64,
+      "end": 84.99,
+      "value": "B"
+    },
+    {
+      "start": 84.99,
+      "end": 85.1,
+      "value": "E"
+    },
+    {
+      "start": 85.1,
+      "end": 85.32,
+      "value": "B"
+    },
+    {
+      "start": 85.32,
+      "end": 85.42,
+      "value": "G"
+    },
+    {
+      "start": 85.42,
+      "end": 85.64,
+      "value": "C"
+    },
+    {
+      "start": 85.64,
+      "end": 85.8,
+      "value": "G"
+    },
+    {
+      "start": 85.8,
+      "end": 85.94,
+      "value": "D"
+    },
+    {
+      "start": 85.94,
+      "end": 86.01,
+      "value": "A"
+    },
+    {
+      "start": 86.01,
+      "end": 86.14,
+      "value": "D"
+    },
+    {
+      "start": 86.14,
+      "end": 86.21,
+      "value": "C"
+    },
+    {
+      "start": 86.21,
+      "end": 86.4,
+      "value": "D"
+    },
+    {
+      "start": 86.4,
+      "end": 86.49,
+      "value": "B"
+    },
+    {
+      "start": 86.49,
+      "end": 86.64,
+      "value": "C"
+    },
+    {
+      "start": 86.64,
+      "end": 86.97,
+      "value": "X"
+    },
+    {
+      "start": 86.97,
+      "end": 87.3,
+      "value": "B"
+    },
+    {
+      "start": 87.3,
+      "end": 87.41,
+      "value": "G"
+    },
+    {
+      "start": 87.41,
+      "end": 87.57,
+      "value": "C"
+    },
+    {
+      "start": 87.57,
+      "end": 87.7,
+      "value": "E"
+    },
+    {
+      "start": 87.7,
+      "end": 87.79,
+      "value": "B"
+    },
+    {
+      "start": 87.79,
+      "end": 87.86,
+      "value": "C"
+    },
+    {
+      "start": 87.86,
+      "end": 87.97,
+      "value": "B"
+    },
+    {
+      "start": 87.97,
+      "end": 88.08,
+      "value": "G"
+    },
+    {
+      "start": 88.08,
+      "end": 88.16,
+      "value": "B"
+    },
+    {
+      "start": 88.16,
+      "end": 88.32,
+      "value": "F"
+    },
+    {
+      "start": 88.32,
+      "end": 88.53,
+      "value": "C"
+    },
+    {
+      "start": 88.53,
+      "end": 88.63,
+      "value": "G"
+    },
+    {
+      "start": 88.63,
+      "end": 88.78,
+      "value": "D"
+    },
+    {
+      "start": 88.78,
+      "end": 88.98,
+      "value": "A"
+    },
+    {
+      "start": 88.98,
+      "end": 89.2,
+      "value": "X"
+    },
+    {
+      "start": 89.2,
+      "end": 89.31,
+      "value": "G"
+    },
+    {
+      "start": 89.31,
+      "end": 89.39,
+      "value": "B"
+    },
+    {
+      "start": 89.39,
+      "end": 89.59,
+      "value": "F"
+    },
+    {
+      "start": 89.59,
+      "end": 89.98,
+      "value": "D"
+    },
+    {
+      "start": 89.98,
+      "end": 90.07,
+      "value": "B"
+    },
+    {
+      "start": 90.07,
+      "end": 90.21,
+      "value": "D"
+    },
+    {
+      "start": 90.21,
+      "end": 90.36,
+      "value": "B"
+    },
+    {
+      "start": 90.36,
+      "end": 90.43,
+      "value": "C"
+    },
+    {
+      "start": 90.43,
+      "end": 90.51,
+      "value": "H"
+    },
+    {
+      "start": 90.51,
+      "end": 90.68,
+      "value": "C"
+    },
+    {
+      "start": 90.68,
+      "end": 90.77,
+      "value": "E"
+    },
+    {
+      "start": 90.77,
+      "end": 90.84,
+      "value": "A"
+    },
+    {
+      "start": 90.84,
+      "end": 91.12,
+      "value": "B"
+    },
+    {
+      "start": 91.12,
+      "end": 91.24,
+      "value": "C"
+    },
+    {
+      "start": 91.24,
+      "end": 91.36,
+      "value": "B"
+    },
+    {
+      "start": 91.36,
+      "end": 91.73,
+      "value": "C"
+    },
+    {
+      "start": 91.73,
+      "end": 91.81,
+      "value": "E"
+    },
+    {
+      "start": 91.81,
+      "end": 91.93,
+      "value": "A"
+    },
+    {
+      "start": 91.93,
+      "end": 92.01,
+      "value": "C"
+    },
+    {
+      "start": 92.01,
+      "end": 92.44,
+      "value": "B"
+    },
+    {
+      "start": 92.44,
+      "end": 92.56,
+      "value": "D"
+    },
+    {
+      "start": 92.56,
+      "end": 92.64,
+      "value": "H"
+    },
+    {
+      "start": 92.64,
+      "end": 92.94,
+      "value": "B"
+    },
+    {
+      "start": 92.94,
+      "end": 93.03,
+      "value": "C"
+    },
+    {
+      "start": 93.03,
+      "end": 93.41,
+      "value": "E"
+    },
+    {
+      "start": 93.41,
+      "end": 93.48,
+      "value": "C"
+    },
+    {
+      "start": 93.48,
+      "end": 93.56,
+      "value": "H"
+    },
+    {
+      "start": 93.56,
+      "end": 93.62,
+      "value": "A"
+    },
+    {
+      "start": 93.62,
+      "end": 93.74,
+      "value": "E"
+    },
+    {
+      "start": 93.74,
+      "end": 93.91,
+      "value": "B"
+    },
+    {
+      "start": 93.91,
+      "end": 94.1,
+      "value": "C"
+    },
+    {
+      "start": 94.1,
+      "end": 94.61,
+      "value": "X"
+    },
+    {
+      "start": 94.61,
+      "end": 94.89,
+      "value": "C"
+    },
+    {
+      "start": 94.89,
+      "end": 94.99,
+      "value": "B"
+    },
+    {
+      "start": 94.99,
+      "end": 95.08,
+      "value": "E"
+    },
+    {
+      "start": 95.08,
+      "end": 95.4,
+      "value": "B"
+    },
+    {
+      "start": 95.4,
+      "end": 95.48,
+      "value": "C"
+    },
+    {
+      "start": 95.48,
+      "end": 95.54,
+      "value": "A"
+    },
+    {
+      "start": 95.54,
+      "end": 95.63,
+      "value": "E"
+    },
+    {
+      "start": 95.63,
+      "end": 95.71,
+      "value": "B"
+    },
+    {
+      "start": 95.71,
+      "end": 95.79,
+      "value": "E"
+    },
+    {
+      "start": 95.79,
+      "end": 95.96,
+      "value": "B"
+    },
+    {
+      "start": 95.96,
+      "end": 96.02,
+      "value": "A"
+    },
+    {
+      "start": 96.02,
+      "end": 96.13,
+      "value": "E"
+    },
+    {
+      "start": 96.13,
+      "end": 96.23,
+      "value": "B"
+    },
+    {
+      "start": 96.23,
+      "end": 96.6,
+      "value": "C"
+    },
+    {
+      "start": 96.6,
+      "end": 96.67,
+      "value": "E"
+    },
+    {
+      "start": 96.67,
+      "end": 96.73,
+      "value": "A"
+    },
+    {
+      "start": 96.73,
+      "end": 96.82,
+      "value": "C"
+    },
+    {
+      "start": 96.82,
+      "end": 96.93,
+      "value": "B"
+    },
+    {
+      "start": 96.93,
+      "end": 97.08,
+      "value": "C"
+    },
+    {
+      "start": 97.08,
+      "end": 97.21,
+      "value": "B"
+    },
+    {
+      "start": 97.21,
+      "end": 97.38,
+      "value": "C"
+    },
+    {
+      "start": 97.38,
+      "end": 97.57,
+      "value": "B"
+    },
+    {
+      "start": 97.57,
+      "end": 97.72,
+      "value": "E"
+    },
+    {
+      "start": 97.72,
+      "end": 97.78,
+      "value": "A"
+    },
+    {
+      "start": 97.78,
+      "end": 97.92,
+      "value": "C"
+    },
+    {
+      "start": 97.92,
+      "end": 98.01,
+      "value": "E"
+    },
+    {
+      "start": 98.01,
+      "end": 98.13,
+      "value": "F"
+    },
+    {
+      "start": 98.13,
+      "end": 98.22,
+      "value": "H"
+    },
+    {
+      "start": 98.22,
+      "end": 98.29,
+      "value": "A"
+    },
+    {
+      "start": 98.29,
+      "end": 98.41,
+      "value": "E"
+    },
+    {
+      "start": 98.41,
+      "end": 98.57,
+      "value": "B"
+    },
+    {
+      "start": 98.57,
+      "end": 98.76,
+      "value": "C"
+    },
+    {
+      "start": 98.76,
+      "end": 99.21,
+      "value": "X"
+    },
+    {
+      "start": 99.21,
+      "end": 99.35,
+      "value": "C"
+    },
+    {
+      "start": 99.35,
+      "end": 99.41,
+      "value": "A"
+    },
+    {
+      "start": 99.41,
+      "end": 99.52,
+      "value": "D"
+    },
+    {
+      "start": 99.52,
+      "end": 99.72,
+      "value": "B"
+    },
+    {
+      "start": 99.72,
+      "end": 99.92,
+      "value": "C"
+    },
+    {
+      "start": 99.92,
+      "end": 100.02,
+      "value": "B"
+    },
+    {
+      "start": 100.02,
+      "end": 100.14,
+      "value": "E"
+    },
+    {
+      "start": 100.14,
+      "end": 100.2,
+      "value": "A"
+    },
+    {
+      "start": 100.2,
+      "end": 100.33,
+      "value": "E"
+    },
+    {
+      "start": 100.33,
+      "end": 100.48,
+      "value": "F"
+    },
+    {
+      "start": 100.48,
+      "end": 100.68,
+      "value": "E"
+    },
+    {
+      "start": 100.68,
+      "end": 100.74,
+      "value": "A"
+    },
+    {
+      "start": 100.74,
+      "end": 100.87,
+      "value": "F"
+    },
+    {
+      "start": 100.87,
+      "end": 100.99,
+      "value": "G"
+    },
+    {
+      "start": 100.99,
+      "end": 101.4,
+      "value": "B"
+    },
+    {
+      "start": 101.4,
+      "end": 101.74,
+      "value": "X"
+    },
+    {
+      "start": 101.74,
+      "end": 101.84,
+      "value": "A"
+    },
+    {
+      "start": 101.84,
+      "end": 101.92,
+      "value": "C"
+    },
+    {
+      "start": 101.92,
+      "end": 102.06,
+      "value": "B"
+    },
+    {
+      "start": 102.06,
+      "end": 102.14,
+      "value": "C"
+    },
+    {
+      "start": 102.14,
+      "end": 102.26,
+      "value": "B"
+    },
+    {
+      "start": 102.26,
+      "end": 102.37,
+      "value": "C"
+    },
+    {
+      "start": 102.37,
+      "end": 102.53,
+      "value": "D"
+    },
+    {
+      "start": 102.53,
+      "end": 103.11,
+      "value": "B"
+    },
+    {
+      "start": 103.11,
+      "end": 103.19,
+      "value": "G"
+    },
+    {
+      "start": 103.19,
+      "end": 103.33,
+      "value": "D"
+    },
+    {
+      "start": 103.33,
+      "end": 103.46,
+      "value": "E"
+    },
+    {
+      "start": 103.46,
+      "end": 103.55,
+      "value": "B"
+    },
+    {
+      "start": 103.55,
+      "end": 103.61,
+      "value": "A"
+    },
+    {
+      "start": 103.61,
+      "end": 103.86,
+      "value": "E"
+    },
+    {
+      "start": 103.86,
+      "end": 103.94,
+      "value": "A"
+    },
+    {
+      "start": 103.94,
+      "end": 104.01,
+      "value": "C"
+    },
+    {
+      "start": 104.01,
+      "end": 104.17,
+      "value": "B"
+    },
+    {
+      "start": 104.17,
+      "end": 104.25,
+      "value": "A"
+    },
+    {
+      "start": 104.25,
+      "end": 104.42,
+      "value": "B"
+    },
+    {
+      "start": 104.42,
+      "end": 104.49,
+      "value": "C"
+    },
+    {
+      "start": 104.49,
+      "end": 104.76,
+      "value": "B"
+    },
+    {
+      "start": 104.76,
+      "end": 104.82,
+      "value": "A"
+    },
+    {
+      "start": 104.82,
+      "end": 105.03,
+      "value": "D"
+    },
+    {
+      "start": 105.03,
+      "end": 105.15,
+      "value": "B"
+    },
+    {
+      "start": 105.15,
+      "end": 105.29,
+      "value": "C"
+    },
+    {
+      "start": 105.29,
+      "end": 105.49,
+      "value": "X"
+    },
+    {
+      "start": 105.49,
+      "end": 105.8,
+      "value": "B"
+    },
+    {
+      "start": 105.8,
+      "end": 105.9,
+      "value": "C"
+    },
+    {
+      "start": 105.9,
+      "end": 105.96,
+      "value": "A"
+    },
+    {
+      "start": 105.96,
+      "end": 106.05,
+      "value": "C"
+    },
+    {
+      "start": 106.05,
+      "end": 106.22,
+      "value": "B"
+    },
+    {
+      "start": 106.22,
+      "end": 106.32,
+      "value": "E"
+    },
+    {
+      "start": 106.32,
+      "end": 106.38,
+      "value": "A"
+    },
+    {
+      "start": 106.38,
+      "end": 106.51,
+      "value": "B"
+    },
+    {
+      "start": 106.51,
+      "end": 106.63,
+      "value": "C"
+    },
+    {
+      "start": 106.63,
+      "end": 106.84,
+      "value": "B"
+    },
+    {
+      "start": 106.84,
+      "end": 107.0,
+      "value": "E"
+    },
+    {
+      "start": 107.0,
+      "end": 107.26,
+      "value": "B"
+    },
+    {
+      "start": 107.26,
+      "end": 107.47,
+      "value": "C"
+    },
+    {
+      "start": 107.47,
+      "end": 107.58,
+      "value": "H"
+    },
+    {
+      "start": 107.58,
+      "end": 107.66,
+      "value": "C"
+    },
+    {
+      "start": 107.66,
+      "end": 107.78,
+      "value": "B"
+    },
+    {
+      "start": 107.78,
+      "end": 107.84,
+      "value": "G"
+    },
+    {
+      "start": 107.84,
+      "end": 108.12,
+      "value": "B"
+    },
+    {
+      "start": 108.12,
+      "end": 108.21,
+      "value": "C"
+    },
+    {
+      "start": 108.21,
+      "end": 108.3,
+      "value": "G"
+    },
+    {
+      "start": 108.3,
+      "end": 108.51,
+      "value": "C"
+    },
+    {
+      "start": 108.51,
+      "end": 108.61,
+      "value": "B"
+    },
+    {
+      "start": 108.61,
+      "end": 108.7,
+      "value": "F"
+    },
+    {
+      "start": 108.7,
+      "end": 108.83,
+      "value": "D"
+    },
+    {
+      "start": 108.83,
+      "end": 108.95,
+      "value": "B"
+    },
+    {
+      "start": 108.95,
+      "end": 109.1,
+      "value": "C"
+    },
+    {
+      "start": 109.1,
+      "end": 109.53,
+      "value": "X"
+    },
+    {
+      "start": 109.53,
+      "end": 109.69,
+      "value": "F"
+    },
+    {
+      "start": 109.69,
+      "end": 109.8,
+      "value": "C"
+    },
+    {
+      "start": 109.8,
+      "end": 109.93,
+      "value": "B"
+    },
+    {
+      "start": 109.93,
+      "end": 109.99,
+      "value": "C"
+    },
+    {
+      "start": 109.99,
+      "end": 110.31,
+      "value": "B"
+    },
+    {
+      "start": 110.31,
+      "end": 110.42,
+      "value": "E"
+    },
+    {
+      "start": 110.42,
+      "end": 110.51,
+      "value": "C"
+    },
+    {
+      "start": 110.51,
+      "end": 110.59,
+      "value": "B"
+    },
+    {
+      "start": 110.59,
+      "end": 110.94,
+      "value": "C"
+    },
+    {
+      "start": 110.94,
+      "end": 111.05,
+      "value": "B"
+    },
+    {
+      "start": 111.05,
+      "end": 111.17,
+      "value": "G"
+    },
+    {
+      "start": 111.17,
+      "end": 111.58,
+      "value": "E"
+    },
+    {
+      "start": 111.58,
+      "end": 111.71,
+      "value": "C"
+    },
+    {
+      "start": 111.71,
+      "end": 111.84,
+      "value": "B"
+    },
+    {
+      "start": 111.84,
+      "end": 111.92,
+      "value": "G"
+    },
+    {
+      "start": 111.92,
+      "end": 112.08,
+      "value": "B"
+    },
+    {
+      "start": 112.08,
+      "end": 112.3,
+      "value": "C"
+    },
+    {
+      "start": 112.3,
+      "end": 112.41,
+      "value": "F"
+    },
+    {
+      "start": 112.41,
+      "end": 112.49,
+      "value": "C"
+    },
+    {
+      "start": 112.49,
+      "end": 112.58,
+      "value": "G"
+    },
+    {
+      "start": 112.58,
+      "end": 112.7,
+      "value": "C"
+    },
+    {
+      "start": 112.7,
+      "end": 112.85,
+      "value": "B"
+    },
+    {
+      "start": 112.85,
+      "end": 113.13,
+      "value": "C"
+    },
+    {
+      "start": 113.13,
+      "end": 113.25,
+      "value": "E"
+    },
+    {
+      "start": 113.25,
+      "end": 113.36,
+      "value": "B"
+    },
+    {
+      "start": 113.36,
+      "end": 113.42,
+      "value": "G"
+    },
+    {
+      "start": 113.42,
+      "end": 113.48,
+      "value": "E"
+    },
+    {
+      "start": 113.48,
+      "end": 113.63,
+      "value": "B"
+    },
+    {
+      "start": 113.63,
+      "end": 113.79,
+      "value": "C"
+    },
+    {
+      "start": 113.79,
+      "end": 114.01,
+      "value": "F"
+    },
+    {
+      "start": 114.01,
+      "end": 114.1,
+      "value": "E"
+    },
+    {
+      "start": 114.1,
+      "end": 114.19,
+      "value": "B"
+    },
+    {
+      "start": 114.19,
+      "end": 114.25,
+      "value": "A"
+    },
+    {
+      "start": 114.25,
+      "end": 114.36,
+      "value": "D"
+    },
+    {
+      "start": 114.36,
+      "end": 114.52,
+      "value": "C"
+    },
+    {
+      "start": 114.52,
+      "end": 114.6,
+      "value": "B"
+    },
+    {
+      "start": 114.6,
+      "end": 114.79,
+      "value": "C"
+    },
+    {
+      "start": 114.79,
+      "end": 115.21,
+      "value": "X"
+    },
+    {
+      "start": 115.21,
+      "end": 115.32,
+      "value": "F"
+    },
+    {
+      "start": 115.32,
+      "end": 115.38,
+      "value": "C"
+    },
+    {
+      "start": 115.38,
+      "end": 115.81,
+      "value": "B"
+    },
+    {
+      "start": 115.81,
+      "end": 116.41,
+      "value": "E"
+    },
+    {
+      "start": 116.41,
+      "end": 116.52,
+      "value": "F"
+    },
+    {
+      "start": 116.52,
+      "end": 116.65,
+      "value": "B"
+    },
+    {
+      "start": 116.65,
+      "end": 116.74,
+      "value": "A"
+    },
+    {
+      "start": 116.74,
+      "end": 116.89,
+      "value": "C"
+    },
+    {
+      "start": 116.89,
+      "end": 117.0,
+      "value": "B"
+    },
+    {
+      "start": 117.0,
+      "end": 117.07,
+      "value": "C"
+    },
+    {
+      "start": 117.07,
+      "end": 117.43,
+      "value": "B"
+    },
+    {
+      "start": 117.43,
+      "end": 117.51,
+      "value": "C"
+    },
+    {
+      "start": 117.51,
+      "end": 117.62,
+      "value": "A"
+    },
+    {
+      "start": 117.62,
+      "end": 117.83,
+      "value": "B"
+    },
+    {
+      "start": 117.83,
+      "end": 117.89,
+      "value": "A"
+    },
+    {
+      "start": 117.89,
+      "end": 117.95,
+      "value": "C"
+    },
+    {
+      "start": 117.95,
+      "end": 118.14,
+      "value": "B"
+    },
+    {
+      "start": 118.14,
+      "end": 118.39,
+      "value": "E"
+    },
+    {
+      "start": 118.39,
+      "end": 118.55,
+      "value": "C"
+    },
+    {
+      "start": 118.55,
+      "end": 118.67,
+      "value": "A"
+    },
+    {
+      "start": 118.67,
+      "end": 118.97,
+      "value": "B"
+    },
+    {
+      "start": 118.97,
+      "end": 119.5,
+      "value": "C"
+    },
+    {
+      "start": 119.5,
+      "end": 119.56,
+      "value": "G"
+    },
+    {
+      "start": 119.56,
+      "end": 119.73,
+      "value": "E"
+    },
+    {
+      "start": 119.73,
+      "end": 120.06,
+      "value": "B"
+    },
+    {
+      "start": 120.06,
+      "end": 120.56,
+      "value": "X"
+    },
+    {
+      "start": 120.56,
+      "end": 120.76,
+      "value": "F"
+    },
+    {
+      "start": 120.76,
+      "end": 120.84,
+      "value": "H"
+    },
+    {
+      "start": 120.84,
+      "end": 120.9,
+      "value": "A"
+    },
+    {
+      "start": 120.9,
+      "end": 121.0,
+      "value": "E"
+    },
+    {
+      "start": 121.0,
+      "end": 121.13,
+      "value": "B"
+    },
+    {
+      "start": 121.13,
+      "end": 121.2,
+      "value": "C"
+    },
+    {
+      "start": 121.2,
+      "end": 121.39,
+      "value": "D"
+    },
+    {
+      "start": 121.39,
+      "end": 121.45,
+      "value": "A"
+    },
+    {
+      "start": 121.45,
+      "end": 121.54,
+      "value": "C"
+    },
+    {
+      "start": 121.54,
+      "end": 121.71,
+      "value": "A"
+    },
+    {
+      "start": 121.71,
+      "end": 121.81,
+      "value": "E"
+    },
+    {
+      "start": 121.81,
+      "end": 121.87,
+      "value": "G"
+    },
+    {
+      "start": 121.87,
+      "end": 122.01,
+      "value": "D"
+    },
+    {
+      "start": 122.01,
+      "end": 122.09,
+      "value": "E"
+    },
+    {
+      "start": 122.09,
+      "end": 122.19,
+      "value": "B"
+    },
+    {
+      "start": 122.19,
+      "end": 122.28,
+      "value": "A"
+    },
+    {
+      "start": 122.28,
+      "end": 122.35,
+      "value": "C"
+    },
+    {
+      "start": 122.35,
+      "end": 122.55,
+      "value": "B"
+    },
+    {
+      "start": 122.55,
+      "end": 122.69,
+      "value": "D"
+    },
+    {
+      "start": 122.69,
+      "end": 122.83,
+      "value": "C"
+    },
+    {
+      "start": 122.83,
+      "end": 122.91,
+      "value": "H"
+    },
+    {
+      "start": 122.91,
+      "end": 123.05,
+      "value": "F"
+    },
+    {
+      "start": 123.05,
+      "end": 123.13,
+      "value": "A"
+    },
+    {
+      "start": 123.13,
+      "end": 123.26,
+      "value": "E"
+    },
+    {
+      "start": 123.26,
+      "end": 123.48,
+      "value": "C"
+    },
+    {
+      "start": 123.48,
+      "end": 123.54,
+      "value": "B"
+    },
+    {
+      "start": 123.54,
+      "end": 123.6,
+      "value": "G"
+    },
+    {
+      "start": 123.6,
+      "end": 123.7,
+      "value": "C"
+    },
+    {
+      "start": 123.7,
+      "end": 123.84,
+      "value": "B"
+    },
+    {
+      "start": 123.84,
+      "end": 123.92,
+      "value": "A"
+    },
+    {
+      "start": 123.92,
+      "end": 124.4,
+      "value": "B"
+    },
+    {
+      "start": 124.4,
+      "end": 124.68,
+      "value": "X"
+    },
+    {
+      "start": 124.68,
+      "end": 124.81,
+      "value": "F"
+    },
+    {
+      "start": 124.81,
+      "end": 125.05,
+      "value": "B"
+    },
+    {
+      "start": 125.05,
+      "end": 125.19,
+      "value": "F"
+    },
+    {
+      "start": 125.19,
+      "end": 125.27,
+      "value": "H"
+    },
+    {
+      "start": 125.27,
+      "end": 125.33,
+      "value": "C"
+    },
+    {
+      "start": 125.33,
+      "end": 125.5,
+      "value": "B"
+    },
+    {
+      "start": 125.5,
+      "end": 125.6,
+      "value": "E"
+    },
+    {
+      "start": 125.6,
+      "end": 125.91,
+      "value": "B"
+    },
+    {
+      "start": 125.91,
+      "end": 125.97,
+      "value": "A"
+    },
+    {
+      "start": 125.97,
+      "end": 126.04,
+      "value": "F"
+    },
+    {
+      "start": 126.04,
+      "end": 126.15,
+      "value": "C"
+    },
+    {
+      "start": 126.15,
+      "end": 126.3,
+      "value": "B"
+    },
+    {
+      "start": 126.3,
+      "end": 126.38,
+      "value": "E"
+    },
+    {
+      "start": 126.38,
+      "end": 126.45,
+      "value": "C"
+    },
+    {
+      "start": 126.45,
+      "end": 126.92,
+      "value": "B"
+    },
+    {
+      "start": 126.92,
+      "end": 127.1,
+      "value": "C"
+    },
+    {
+      "start": 127.1,
+      "end": 127.33,
+      "value": "X"
+    },
+    {
+      "start": 127.33,
+      "end": 127.7,
+      "value": "B"
+    },
+    {
+      "start": 127.7,
+      "end": 127.8,
+      "value": "C"
+    },
+    {
+      "start": 127.8,
+      "end": 127.86,
+      "value": "A"
+    },
+    {
+      "start": 127.86,
+      "end": 128.04,
+      "value": "C"
+    },
+    {
+      "start": 128.04,
+      "end": 128.12,
+      "value": "E"
+    },
+    {
+      "start": 128.12,
+      "end": 128.19,
+      "value": "F"
+    },
+    {
+      "start": 128.19,
+      "end": 128.28,
+      "value": "C"
+    },
+    {
+      "start": 128.28,
+      "end": 128.35,
+      "value": "G"
+    },
+    {
+      "start": 128.35,
+      "end": 128.51,
+      "value": "E"
+    },
+    {
+      "start": 128.51,
+      "end": 128.58,
+      "value": "A"
+    },
+    {
+      "start": 128.58,
+      "end": 128.68,
+      "value": "D"
+    },
+    {
+      "start": 128.68,
+      "end": 128.8,
+      "value": "B"
+    },
+    {
+      "start": 128.8,
+      "end": 128.95,
+      "value": "A"
+    },
+    {
+      "start": 128.95,
+      "end": 129.16,
+      "value": "C"
+    },
+    {
+      "start": 129.16,
+      "end": 129.25,
+      "value": "A"
+    },
+    {
+      "start": 129.25,
+      "end": 129.52,
+      "value": "B"
+    },
+    {
+      "start": 129.52,
+      "end": 129.58,
+      "value": "G"
+    },
+    {
+      "start": 129.58,
+      "end": 129.7,
+      "value": "C"
+    },
+    {
+      "start": 129.7,
+      "end": 130.0,
+      "value": "B"
+    },
+    {
+      "start": 130.0,
+      "end": 130.52,
+      "value": "X"
+    },
+    {
+      "start": 130.52,
+      "end": 130.62,
+      "value": "A"
+    },
+    {
+      "start": 130.62,
+      "end": 130.71,
+      "value": "C"
+    },
+    {
+      "start": 130.71,
+      "end": 130.87,
+      "value": "F"
+    },
+    {
+      "start": 130.87,
+      "end": 131.01,
+      "value": "B"
+    },
+    {
+      "start": 131.01,
+      "end": 131.07,
+      "value": "A"
+    },
+    {
+      "start": 131.07,
+      "end": 131.13,
+      "value": "C"
+    },
+    {
+      "start": 131.13,
+      "end": 131.21,
+      "value": "B"
+    },
+    {
+      "start": 131.21,
+      "end": 131.36,
+      "value": "D"
+    },
+    {
+      "start": 131.36,
+      "end": 131.47,
+      "value": "A"
+    },
+    {
+      "start": 131.47,
+      "end": 131.65,
+      "value": "D"
+    },
+    {
+      "start": 131.65,
+      "end": 131.76,
+      "value": "X"
+    },
+    {
+      "start": 131.76,
+      "end": 131.91,
+      "value": "E"
+    },
+    {
+      "start": 131.91,
+      "end": 132.01,
+      "value": "B"
+    },
+    {
+      "start": 132.01,
+      "end": 132.08,
+      "value": "E"
+    },
+    {
+      "start": 132.08,
+      "end": 132.14,
+      "value": "G"
+    },
+    {
+      "start": 132.14,
+      "end": 132.27,
+      "value": "C"
+    },
+    {
+      "start": 132.27,
+      "end": 132.33,
+      "value": "A"
+    },
+    {
+      "start": 132.33,
+      "end": 132.4,
+      "value": "E"
+    },
+    {
+      "start": 132.4,
+      "end": 132.54,
+      "value": "F"
+    },
+    {
+      "start": 132.54,
+      "end": 132.66,
+      "value": "B"
+    },
+    {
+      "start": 132.66,
+      "end": 132.84,
+      "value": "C"
+    },
+    {
+      "start": 132.84,
+      "end": 132.94,
+      "value": "F"
+    },
+    {
+      "start": 132.94,
+      "end": 133.02,
+      "value": "C"
+    },
+    {
+      "start": 133.02,
+      "end": 133.18,
+      "value": "B"
+    },
+    {
+      "start": 133.18,
+      "end": 133.36,
+      "value": "C"
+    },
+    {
+      "start": 133.36,
+      "end": 133.45,
+      "value": "B"
+    },
+    {
+      "start": 133.45,
+      "end": 133.7,
+      "value": "C"
+    },
+    {
+      "start": 133.7,
+      "end": 133.85,
+      "value": "B"
+    },
+    {
+      "start": 133.85,
+      "end": 133.93,
+      "value": "A"
+    },
+    {
+      "start": 133.93,
+      "end": 134.06,
+      "value": "E"
+    },
+    {
+      "start": 134.06,
+      "end": 134.24,
+      "value": "B"
+    },
+    {
+      "start": 134.24,
+      "end": 134.44,
+      "value": "C"
+    },
+    {
+      "start": 134.44,
+      "end": 134.58,
+      "value": "E"
+    },
+    {
+      "start": 134.58,
+      "end": 134.88,
+      "value": "B"
+    },
+    {
+      "start": 134.88,
+      "end": 135.01,
+      "value": "C"
+    },
+    {
+      "start": 135.01,
+      "end": 135.24,
+      "value": "A"
+    },
+    {
+      "start": 135.24,
+      "end": 135.71,
+      "value": "X"
+    },
+    {
+      "start": 135.71,
+      "end": 135.83,
+      "value": "C"
+    },
+    {
+      "start": 135.83,
+      "end": 135.93,
+      "value": "H"
+    },
+    {
+      "start": 135.93,
+      "end": 136.06,
+      "value": "B"
+    },
+    {
+      "start": 136.06,
+      "end": 136.16,
+      "value": "C"
+    },
+    {
+      "start": 136.16,
+      "end": 136.24,
+      "value": "A"
+    },
+    {
+      "start": 136.24,
+      "end": 136.39,
+      "value": "E"
+    },
+    {
+      "start": 136.39,
+      "end": 136.49,
+      "value": "B"
+    },
+    {
+      "start": 136.49,
+      "end": 136.59,
+      "value": "F"
+    },
+    {
+      "start": 136.59,
+      "end": 136.68,
+      "value": "C"
+    },
+    {
+      "start": 136.68,
+      "end": 136.84,
+      "value": "B"
+    },
+    {
+      "start": 136.84,
+      "end": 137.03,
+      "value": "E"
+    },
+    {
+      "start": 137.03,
+      "end": 137.1,
+      "value": "G"
+    },
+    {
+      "start": 137.1,
+      "end": 137.17,
+      "value": "C"
+    },
+    {
+      "start": 137.17,
+      "end": 137.49,
+      "value": "B"
+    },
+    {
+      "start": 137.49,
+      "end": 137.57,
+      "value": "A"
+    },
+    {
+      "start": 137.57,
+      "end": 137.67,
+      "value": "E"
+    },
+    {
+      "start": 137.67,
+      "end": 137.84,
+      "value": "B"
+    },
+    {
+      "start": 137.84,
+      "end": 138.03,
+      "value": "C"
+    },
+    {
+      "start": 138.03,
+      "end": 138.44,
+      "value": "X"
+    }
+  ]
+}

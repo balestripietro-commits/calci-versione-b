@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": 4,
+  "sourceAudio": "audio/it/04_pieve.mp3",
+  "duration": 159.4,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "La Pieve. Devo ammettere che questo è uno dei luoghi che aspettavo di vedere più degli altri. Ne ho letto la storia, studiato le forme, incontrato il suo nome in più di un documento. E ora, finalmente, è qui davanti a me. E poi c’è un dettaglio che, da certosino, devo riconoscere. Mi costa un po’ dirlo, ma… la Pieve dei Santi Giovanni ed Ermolao è più antica della mia amata Certosa. Quando la Certosa ancora non esisteva, qui si pregava già da secoli. La Pieve risale alla fine dell’XI secolo. Guardate la facciata: le pietre di colori diversi, gli archetti, le forme che richiamano il romanico pisano. Calci era legata a Pisa, ma questa chiesa aveva soprattutto un compito vicino alla vita della valle. Era il punto di riferimento religioso di tutto il territorio circostante. Non era soltanto la chiesa del centro. Da qui dipendevano chiese più piccole sparse nel territorio; qui arrivavano persone che abitavano in nuclei distinti della valle. Il legame con Pisa andava anche oltre l’architettura. Dai boschi di questi monti proveniva legname destinato ai cantieri navali pisani. Alcune delle navi che prendevano il mare cominciavano, almeno in parte, proprio con alberi cresciuti quassù. La parola pieve ci dà un altro indizio sul ruolo della chiesa. Qui si amministrava il battesimo. Se potete entrare, cercate il fonte battesimale nella navata sinistra: è ricavato da un grande blocco di pietra e sul davanti mostra il Battesimo di Gesù. Pensate a quanti secoli sono passati da quando fu realizzato. Le persone, le case e le strade attorno alla Pieve sono cambiate; quel fonte è ancora qui. Qui sono custodite anche le reliquie di Sant’Ermolao, patrono di Calci. Giunsero nella Pieve all’inizio del XII secolo e il suo culto è rimasto vivo nella valle. Un tempo, per la sua festa, i contadini portavano a benedire i prodotti della terra e l’olio. È una di quelle storie in cui la vita religiosa e quella quotidiana del paese si incontrano. Prima di andar via, vi lascio un dettaglio. Nella Pieve c’era un tempo un pulpito di legno, demolito nel 1954. Fra le sue decorazioni comparivano tre piedi calzati. Non cercatelo all’interno: non c’è più. Ricordate soltanto quei tre calzari; ci serviranno più avanti. Alla prossima tappa proveremo a rispondere a una domanda apparentemente semplicissima: perché Calci si chiama Calci? Vi anticipo soltanto una cosa: la risposta è molto meno semplice della domanda.",
+  "reviewNote": "Testo del copione approvato con Bruno, dicembre 2026.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 0.84,
+      "text": "La Pieve."
+    },
+    {
+      "start": 1.24,
+      "end": 3.81,
+      "text": "Devo ammettere che questo è uno dei luoghi"
+    },
+    {
+      "start": 3.81,
+      "end": 5.99,
+      "text": "che aspettavo di vedere più degli altri."
+    },
+    {
+      "start": 6.39,
+      "end": 8.887,
+      "text": "Ne ho letto la storia, studiato le forme,"
+    },
+    {
+      "start": 9.07,
+      "end": 11.7,
+      "text": "incontrato il suo nome in più di un documento."
+    },
+    {
+      "start": 12.03,
+      "end": 14.91,
+      "text": "E ora, finalmente, è qui davanti a me."
+    },
+    {
+      "start": 15.31,
+      "end": 18.06,
+      "text": "E poi c'è un dettaglio che, da certosino,"
+    },
+    {
+      "start": 18.06,
+      "end": 19.14,
+      "text": "devo riconoscere."
+    },
+    {
+      "start": 19.41,
+      "end": 23.06,
+      "text": "Mi costa un po' dirlo, ma… la Pieve dei Santi Giovanni"
+    },
+    {
+      "start": 23.06,
+      "end": 26.36,
+      "text": "ed Ermolao è più antica della mia amata Certosa."
+    },
+    {
+      "start": 26.71,
+      "end": 28.943,
+      "text": "Quando la Certosa ancora non esisteva,"
+    },
+    {
+      "start": 29.06,
+      "end": 31.0,
+      "text": "qui si pregava già da secoli."
+    },
+    {
+      "start": 31.31,
+      "end": 34.38,
+      "text": "La Pieve risale alla fine dell'XI secolo."
+    },
+    {
+      "start": 34.7,
+      "end": 37.873,
+      "text": "Guardate la facciata: le pietre di colori diversi,"
+    },
+    {
+      "start": 37.91,
+      "end": 41.39,
+      "text": "gli archetti, le forme che richiamano il romanico pisano."
+    },
+    {
+      "start": 41.74,
+      "end": 45.01,
+      "text": "Calci era legata a Pisa, ma questa chiesa aveva"
+    },
+    {
+      "start": 45.01,
+      "end": 47.84,
+      "text": "soprattutto un compito vicino alla vita della valle."
+    },
+    {
+      "start": 48.09,
+      "end": 50.483,
+      "text": "Era il punto di riferimento religioso"
+    },
+    {
+      "start": 50.54,
+      "end": 52.44,
+      "text": "di tutto il territorio circostante."
+    },
+    {
+      "start": 52.76,
+      "end": 54.86,
+      "text": "Non era soltanto la chiesa del centro."
+    },
+    {
+      "start": 55.05,
+      "end": 57.82,
+      "text": "Da qui dipendevano chiese più piccole sparse"
+    },
+    {
+      "start": 57.82,
+      "end": 60.2,
+      "text": "nel territorio; qui arrivavano persone"
+    },
+    {
+      "start": 60.2,
+      "end": 62.61,
+      "text": "che abitavano in nuclei distinti della valle."
+    },
+    {
+      "start": 63.03,
+      "end": 66.38,
+      "text": "Il legame con Pisa andava anche oltre l'architettura."
+    },
+    {
+      "start": 66.64,
+      "end": 68.5,
+      "text": "Dai boschi di questi monti proveniva"
+    },
+    {
+      "start": 68.5,
+      "end": 71.2,
+      "text": "legname destinato ai cantieri navali pisani."
+    },
+    {
+      "start": 71.59,
+      "end": 74.55,
+      "text": "Alcune delle navi che prendevano il mare cominciavano,"
+    },
+    {
+      "start": 74.58,
+      "end": 77.92,
+      "text": "almeno in parte, proprio con alberi cresciuti quassù."
+    },
+    {
+      "start": 78.32,
+      "end": 80.71,
+      "text": "La parola pieve ci dà un altro"
+    },
+    {
+      "start": 80.71,
+      "end": 82.45,
+      "text": "indizio sul ruolo della chiesa."
+    },
+    {
+      "start": 82.77,
+      "end": 84.81,
+      "text": "Qui si amministrava il battesimo."
+    },
+    {
+      "start": 85.18,
+      "end": 87.29,
+      "text": "Se potete entrare, cercate il fonte"
+    },
+    {
+      "start": 87.29,
+      "end": 89.38,
+      "text": "battesimale nella navata sinistra:"
+    },
+    {
+      "start": 89.66,
+      "end": 91.893,
+      "text": "è ricavato da un grande blocco di pietra"
+    },
+    {
+      "start": 91.95,
+      "end": 94.56,
+      "text": "e sul davanti mostra il Battesimo di Gesù."
+    },
+    {
+      "start": 94.87,
+      "end": 96.6,
+      "text": "Pensate a quanti secoli sono"
+    },
+    {
+      "start": 96.6,
+      "end": 98.52,
+      "text": "passati da quando fu realizzato."
+    },
+    {
+      "start": 98.81,
+      "end": 101.24,
+      "text": "Le persone, le case e le strade attorno"
+    },
+    {
+      "start": 101.24,
+      "end": 104.81,
+      "text": "alla Pieve sono cambiate; quel fonte è ancora qui."
+    },
+    {
+      "start": 105.19,
+      "end": 107.13,
+      "text": "Qui sono custodite anche le reliquie"
+    },
+    {
+      "start": 107.13,
+      "end": 109.6,
+      "text": "di Sant'Ermolao, patrono di Calci."
+    },
+    {
+      "start": 109.87,
+      "end": 112.883,
+      "text": "Giunsero nella Pieve all'inizio del XII secolo"
+    },
+    {
+      "start": 112.98,
+      "end": 115.45,
+      "text": "e il suo culto è rimasto vivo nella valle."
+    },
+    {
+      "start": 115.76,
+      "end": 118.81,
+      "text": "Un tempo, per la sua festa, i contadini portavano"
+    },
+    {
+      "start": 118.81,
+      "end": 121.44,
+      "text": "a benedire i prodotti della terra e l'olio."
+    },
+    {
+      "start": 121.74,
+      "end": 124.11,
+      "text": "È una di quelle storie in cui la vita religiosa"
+    },
+    {
+      "start": 124.11,
+      "end": 126.88,
+      "text": "e quella quotidiana del paese si incontrano."
+    },
+    {
+      "start": 127.25,
+      "end": 129.55,
+      "text": "Prima di andar via, vi lascio un dettaglio."
+    },
+    {
+      "start": 129.86,
+      "end": 132.11,
+      "text": "Nella Pieve c'era un tempo un pulpito"
+    },
+    {
+      "start": 132.11,
+      "end": 135.22,
+      "text": "di legno, demolito nel 1954."
+    },
+    {
+      "start": 135.49,
+      "end": 138.8,
+      "text": "Fra le sue decorazioni comparivano tre piedi calzati."
+    },
+    {
+      "start": 139.07,
+      "end": 141.52,
+      "text": "Non cercatelo all'interno: non c'è più."
+    },
+    {
+      "start": 141.78,
+      "end": 144.27,
+      "text": "Ricordate soltanto quei tre calzari;"
+    },
+    {
+      "start": 144.53,
+      "end": 145.99,
+      "text": "ci serviranno più avanti."
+    },
+    {
+      "start": 146.37,
+      "end": 148.6,
+      "text": "Alla prossima tappa proveremo a rispondere"
+    },
+    {
+      "start": 148.6,
+      "end": 151.16,
+      "text": "a una domanda apparentemente semplicissima:"
+    },
+    {
+      "start": 151.49,
+      "end": 153.8,
+      "text": "perché Calci si chiama Calci?"
+    },
+    {
+      "start": 154.1,
+      "end": 155.933,
+      "text": "Vi anticipo soltanto una cosa:"
+    },
+    {
+      "start": 156.09,
+      "end": 159.253,
+      "text": "la risposta è molto meno semplice della domanda."
+    }
+  ],
+  "text": "La Pieve. Devo ammettere che questo è uno dei luoghi che aspettavo di vedere più degli altri. Ne ho letto la storia, studiato le forme, incontrato il suo nome in più di un documento. E ora, finalmente, è qui davanti a me. E poi c'è un dettaglio che, da certosino, devo riconoscere. Mi costa un po' dirlo, ma… la Pieve dei Santi Giovanni ed Ermolao è più antica della mia amata Certosa. Quando la Certosa ancora non esisteva, qui si pregava già da secoli. La Pieve risale alla fine dell'XI secolo. Guardate la facciata: le pietre di colori diversi, gli archetti, le forme che richiamano il romanico pisano. Calci era legata a Pisa, ma questa chiesa aveva soprattutto un compito vicino alla vita della valle. Era il punto di riferimento religioso di tutto il territorio circostante. Non era soltanto la chiesa del centro. Da qui dipendevano chiese più piccole sparse nel territorio; qui arrivavano persone che abitavano in nuclei distinti della valle. Il legame con Pisa andava anche oltre l'architettura. Dai boschi di questi monti proveniva legname destinato ai cantieri navali pisani. Alcune delle navi che prendevano il mare cominciavano, almeno in parte, proprio con alberi cresciuti quassù. La parola pieve ci dà un altro indizio sul ruolo della chiesa. Qui si amministrava il battesimo. Se potete entrare, cercate il fonte battesimale nella navata sinistra: è ricavato da un grande blocco di pietra e sul davanti mostra il Battesimo di Gesù. Pensate a quanti secoli sono passati da quando fu realizzato. Le persone, le case e le strade attorno alla Pieve sono cambiate; quel fonte è ancora qui. Qui sono custodite anche le reliquie di Sant'Ermolao, patrono di Calci. Giunsero nella Pieve all'inizio del XII secolo e il suo culto è rimasto vivo nella valle. Un tempo, per la sua festa, i contadini portavano a benedire i prodotti della terra e l'olio. È una di quelle storie in cui la vita religiosa e quella quotidiana del paese si incontrano. Prima di andar via, vi lascio un dettaglio. Nella Pieve c'era un tempo un pulpito di legno, demolito nel 1954. Fra le sue decorazioni comparivano tre piedi calzati. Non cercatelo all'interno: non c'è più. Ricordate soltanto quei tre calzari; ci serviranno più avanti. Alla prossima tappa proveremo a rispondere a una domanda apparentemente semplicissima: perché Calci si chiama Calci? Vi anticipo soltanto una cosa: la risposta è molto meno semplice della domanda."
+}

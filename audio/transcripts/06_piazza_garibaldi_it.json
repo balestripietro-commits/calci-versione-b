@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "status": "aligned-to-approved-script",
+  "language": "it-IT",
+  "stop": 6,
+  "sourceAudio": "audio/it/06_piazza_garibaldi.mp3",
+  "duration": 138.44,
+  "alignment": {
+    "engine": "NVIDIA Parakeet TDT 0.6B v3, tempi per token allineati al copione approvato",
+    "wordTimestamps": true,
+    "reviewRequired": false
+  },
+  "canonicalScript": "I mulini di un tempo quasi non si vedono più, ma il paese non ha dimenticato le proprie origini. Sul ponte vi ho raccontato dell’acqua portata alle ruote, delle macine e delle persone che ci lavoravano. Qui, durante il Gioco del Mulino, le macine tornano al centro della vita di Calci. La sfida nasce nel 1982, si tiene ogni anno a settembre e richiama anche un altro legame con Pisa: la partecipazione dei calcesani al Gioco del Ponte. A Pisa la sfida si svolge sul ponte; qui si è scelto qualcosa che appartenesse alla storia della valle. Le macine, naturalmente. A sfidarsi sono gli otto rioni di Calci: Castelmaggiore–Tre Colli, Pontegrande, Castello, Pieve, Gabella, Corte, Nicosia e Montemagno–San Lorenzo. Sono nomi di luoghi della valle; alcuni sono ben oltre la passeggiata che abbiamo fatto oggi. Per il gioco, però, si ritrovano tutti in questa piazza. Per un giorno non sono soltanto parti dello stesso paese: diventano avversari. Ogni rione schiera tre mugnai. Alle macine di pietra verrucana vengono fissate lunghe stanghe. Due squadre si affrontano spingendo in direzioni opposte: una riesce ad avanzare, l’altra è costretta ad arretrare. Quando una squadra cede, arriva uno spruzzo di farina a segnare la sconfitta. Ai vincitori va la Fama Alata: un trofeo che raffigura la Fama, figura alata scelta come insegna della Compagnia di Calci al Gioco del Ponte. Adesso sì che posso rispondere alla domanda lasciata in sospeso sul ponte. Le macine non producono più farina, ma i calcesani hanno trovato un modo per riportarle in piazza, insieme ai nomi dei rioni e alla rivalità fra le squadre. Una tradizione nata dal lavoro è diventata una festa che coinvolge tutto il paese. Quando c’è il gioco, questa piazza si riempie di persone, bandiere, voci. Sul ponte abbiamo provato a immaginare il rumore dei vecchi mulini; qui quella storia si può ancora sentire, anche se ha preso una forma completamente diversa. Per l’ultima tappa, non dovremo guardare una chiesa, un ponte o uno stemma. Alziamo lo sguardo verso il monte.",
+  "reviewNote": "Testo del copione approvato con Bruno, dicembre 2026.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 2.58,
+      "text": "I mulini di un tempo quasi non si vedono più,"
+    },
+    {
+      "start": 2.8,
+      "end": 5.95,
+      "text": "ma il paese non ha dimenticato le proprie origini."
+    },
+    {
+      "start": 6.36,
+      "end": 9.677,
+      "text": "Sul ponte vi ho raccontato dell'acqua portata alle ruote,"
+    },
+    {
+      "start": 9.8,
+      "end": 12.42,
+      "text": "delle macine e delle persone che ci lavoravano."
+    },
+    {
+      "start": 12.79,
+      "end": 14.813,
+      "text": "Qui, durante il Gioco del Mulino,"
+    },
+    {
+      "start": 14.97,
+      "end": 17.88,
+      "text": "le macine tornano al centro della vita di Calci."
+    },
+    {
+      "start": 18.28,
+      "end": 22.21,
+      "text": "La sfida nasce nel 1982, si tiene ogni anno"
+    },
+    {
+      "start": 22.21,
+      "end": 25.41,
+      "text": "a settembre e richiama anche un altro legame con Pisa:"
+    },
+    {
+      "start": 25.65,
+      "end": 29.12,
+      "text": "la partecipazione dei calcesani al Gioco del Ponte."
+    },
+    {
+      "start": 29.52,
+      "end": 33.21,
+      "text": "A Pisa la sfida si svolge sul ponte; qui si è scelto"
+    },
+    {
+      "start": 33.21,
+      "end": 35.74,
+      "text": "qualcosa che appartenesse alla storia della valle."
+    },
+    {
+      "start": 35.99,
+      "end": 37.74,
+      "text": "Le macine, naturalmente."
+    },
+    {
+      "start": 38.13,
+      "end": 40.88,
+      "text": "A sfidarsi sono gli otto rioni di Calci:"
+    },
+    {
+      "start": 41.13,
+      "end": 45.37,
+      "text": "Castelmaggiore–Tre Colli, Pontegrande, Castello, Pieve,"
+    },
+    {
+      "start": 45.48,
+      "end": 49.72,
+      "text": "Gabella, Corte, Nicosia e Montemagno–San Lorenzo."
+    },
+    {
+      "start": 50.1,
+      "end": 52.87,
+      "text": "Sono nomi di luoghi della valle; alcuni sono"
+    },
+    {
+      "start": 52.87,
+      "end": 55.36,
+      "text": "ben oltre la passeggiata che abbiamo fatto oggi."
+    },
+    {
+      "start": 55.74,
+      "end": 58.89,
+      "text": "Per il gioco, però, si ritrovano tutti in questa piazza."
+    },
+    {
+      "start": 59.21,
+      "end": 61.44,
+      "text": "Per un giorno non sono soltanto parti"
+    },
+    {
+      "start": 61.44,
+      "end": 64.34,
+      "text": "dello stesso paese: diventano avversari."
+    },
+    {
+      "start": 64.78,
+      "end": 67.0,
+      "text": "Ogni rione schiera tre mugnai."
+    },
+    {
+      "start": 67.34,
+      "end": 69.21,
+      "text": "Alle macine di pietra verrucana"
+    },
+    {
+      "start": 69.21,
+      "end": 71.14,
+      "text": "vengono fissate lunghe stanghe."
+    },
+    {
+      "start": 71.47,
+      "end": 74.88,
+      "text": "Due squadre si affrontano spingendo in direzioni opposte:"
+    },
+    {
+      "start": 75.16,
+      "end": 79.03,
+      "text": "una riesce ad avanzare, l'altra è costretta ad arretrare."
+    },
+    {
+      "start": 79.42,
+      "end": 82.13,
+      "text": "Quando una squadra cede, arriva uno spruzzo"
+    },
+    {
+      "start": 82.13,
+      "end": 84.04,
+      "text": "di farina a segnare la sconfitta."
+    },
+    {
+      "start": 84.45,
+      "end": 86.74,
+      "text": "Ai vincitori va la Fama Alata:"
+    },
+    {
+      "start": 87.04,
+      "end": 89.1,
+      "text": "un trofeo che raffigura la Fama,"
+    },
+    {
+      "start": 89.27,
+      "end": 91.76,
+      "text": "figura alata scelta come insegna della"
+    },
+    {
+      "start": 91.76,
+      "end": 94.15,
+      "text": "Compagnia di Calci al Gioco del Ponte."
+    },
+    {
+      "start": 94.59,
+      "end": 96.61,
+      "text": "Adesso sì che posso rispondere alla"
+    },
+    {
+      "start": 96.61,
+      "end": 98.82,
+      "text": "domanda lasciata in sospeso sul ponte."
+    },
+    {
+      "start": 99.21,
+      "end": 103.0,
+      "text": "Le macine non producono più farina, ma i calcesani"
+    },
+    {
+      "start": 103.0,
+      "end": 105.38,
+      "text": "hanno trovato un modo per riportarle in piazza,"
+    },
+    {
+      "start": 105.53,
+      "end": 109.17,
+      "text": "insieme ai nomi dei rioni e alla rivalità fra le squadre."
+    },
+    {
+      "start": 109.6,
+      "end": 112.37,
+      "text": "Una tradizione nata dal lavoro è diventata"
+    },
+    {
+      "start": 112.37,
+      "end": 114.85,
+      "text": "una festa che coinvolge tutto il paese."
+    },
+    {
+      "start": 115.28,
+      "end": 117.19,
+      "text": "Quando c'è il gioco, questa piazza"
+    },
+    {
+      "start": 117.19,
+      "end": 120.13,
+      "text": "si riempie di persone, bandiere, voci."
+    },
+    {
+      "start": 120.63,
+      "end": 122.74,
+      "text": "Sul ponte abbiamo provato a immaginare"
+    },
+    {
+      "start": 122.74,
+      "end": 124.46,
+      "text": "il rumore dei vecchi mulini;"
+    },
+    {
+      "start": 124.75,
+      "end": 127.167,
+      "text": "qui quella storia si può ancora sentire,"
+    },
+    {
+      "start": 127.37,
+      "end": 130.11,
+      "text": "anche se ha preso una forma completamente diversa."
+    },
+    {
+      "start": 130.61,
+      "end": 133.06,
+      "text": "Per l'ultima tappa, non dovremo guardare"
+    },
+    {
+      "start": 133.06,
+      "end": 135.37,
+      "text": "una chiesa, un ponte o uno stemma."
+    },
+    {
+      "start": 135.75,
+      "end": 138.08,
+      "text": "Alziamo lo sguardo verso il monte."
+    }
+  ],
+  "text": "I mulini di un tempo quasi non si vedono più, ma il paese non ha dimenticato le proprie origini. Sul ponte vi ho raccontato dell'acqua portata alle ruote, delle macine e delle persone che ci lavoravano. Qui, durante il Gioco del Mulino, le macine tornano al centro della vita di Calci. La sfida nasce nel 1982, si tiene ogni anno a settembre e richiama anche un altro legame con Pisa: la partecipazione dei calcesani al Gioco del Ponte. A Pisa la sfida si svolge sul ponte; qui si è scelto qualcosa che appartenesse alla storia della valle. Le macine, naturalmente. A sfidarsi sono gli otto rioni di Calci: Castelmaggiore–Tre Colli, Pontegrande, Castello, Pieve, Gabella, Corte, Nicosia e Montemagno–San Lorenzo. Sono nomi di luoghi della valle; alcuni sono ben oltre la passeggiata che abbiamo fatto oggi. Per il gioco, però, si ritrovano tutti in questa piazza. Per un giorno non sono soltanto parti dello stesso paese: diventano avversari. Ogni rione schiera tre mugnai. Alle macine di pietra verrucana vengono fissate lunghe stanghe. Due squadre si affrontano spingendo in direzioni opposte: una riesce ad avanzare, l'altra è costretta ad arretrare. Quando una squadra cede, arriva uno spruzzo di farina a segnare la sconfitta. Ai vincitori va la Fama Alata: un trofeo che raffigura la Fama, figura alata scelta come insegna della Compagnia di Calci al Gioco del Ponte. Adesso sì che posso rispondere alla domanda lasciata in sospeso sul ponte. Le macine non producono più farina, ma i calcesani hanno trovato un modo per riportarle in piazza, insieme ai nomi dei rioni e alla rivalità fra le squadre. Una tradizione nata dal lavoro è diventata una festa che coinvolge tutto il paese. Quando c'è il gioco, questa piazza si riempie di persone, bandiere, voci. Sul ponte abbiamo provato a immaginare il rumore dei vecchi mulini; qui quella storia si può ancora sentire, anche se ha preso una forma completamente diversa. Per l'ultima tappa, non dovremo guardare una chiesa, un ponte o uno stemma. Alziamo lo sguardo verso il monte."
+}
